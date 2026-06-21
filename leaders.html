@@ -1,0 +1,199 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHYK | Leaders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;700&family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pages.css?v=2">
+  <link rel="stylesheet" href="css/mobile-fix.css?v=6">
+  <link rel="stylesheet" href="css/desktop-extra.css">
+  <link rel="stylesheet" href="css/premium-upgrade.css?v=4">
+  <link rel="stylesheet" href="css/leaders-experience.css?v=14">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js" defer></script>
+</head>
+<body class="leaders-page">
+
+  <!-- Leaders Intro Animation Overlay -->
+  <div class="leaders-intro-overlay" id="leaders-intro" aria-hidden="true">
+    <div class="leaders-intro-inner">
+      <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK" class="leaders-intro-logo" style="filter:brightness(0) invert(1);">
+      <div class="leaders-intro-line-wrap">
+        <div class="leaders-intro-line"></div>
+      </div>
+      <p class="leaders-intro-text">CHYK Leaders</p>
+    </div>
+  </div>
+
+  <div class="persistent-chyk-logo" id="leaders-persistent-logo" style="position:fixed;top:-15px;left:40px;z-index:999999;opacity:0;pointer-events:none;">
+    <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK Logo" style="height:140px;object-fit:contain;filter:brightness(0) invert(1);">
+  </div>
+
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div class="page-transition-overlay"></div>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-top">
+      <nav class="mobile-nav-links"></nav>
+      <a href="join.html" class="mobile-cta">Join CHYK &rarr;</a>
+    </div>
+    <p class="mobile-menu-footer">CHYK &mdash; Chinmaya Yuva Kendra &copy; 2024</p>
+  </div>
+
+  <header class="site-header leaders-header" id="site-header" style="opacity:0;visibility:hidden;">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo">
+        <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK" class="logo-img" style="height:44px;object-fit:contain;">
+      </a>
+      <nav class="desktop-nav"></nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-wrapper leaders-wrapper" style="opacity:0;visibility:hidden;" id="leaders-main">
+
+    <!-- ════ SECTION 1 · HERO ════ -->
+    <section class="leaders-hero lx-hero">
+      <div class="lx-hero-crowd" aria-hidden="true"></div>
+      <div class="leaders-hero-noise"></div>
+      <div class="lx-hero-ghost" aria-hidden="true">LINEAGE</div>
+      <div class="lx-hero-rail">Est. 1975 &middot; The Lineage</div>
+      <div class="lx-hero-inner">
+        <p class="lx-hero-eyebrow">Chinmaya Yuva Kendra</p>
+        <h1 class="lx-hero-title">
+          <span class="lx-line"><span>Leaders of</span></span>
+          <span class="lx-line lx-line-name"><span><em>Chinmaya Yuva Kendra</em></span></span>
+        </h1>
+        <p class="lx-hero-sub">An unbroken lineage of vision and devotion &mdash; from a Himalayan master to the guiding lights of today.</p>
+      </div>
+      <div class="lx-scrollcue"><span></span>Enter the lineage</div>
+    </section>
+
+    <!-- ════ SECTION 2 · LINEAGE JOURNEY ════ -->
+    <section class="lx-lineage" id="lx-lineage">
+      <div class="lx-shead lx-fade">
+        <p class="lx-shead-eyebrow">The Unbroken Thread</p>
+        <h2 class="lx-shead-title">A <em>Living</em> Lineage</h2>
+        <p class="lx-shead-lead">Three generations of realised masters, each passing the flame of Vedanta forward &mdash; the spiritual current from which CHYK was born.</p>
+      </div>
+      <div class="lx-chapters" id="lx-lineage-chapters">
+        <div class="lx-thread" aria-hidden="true"><span class="lx-thread-fill"></span></div>
+      </div>
+    </section>
+
+    <!-- ════ SECTION 3 · CURRENT LEADERSHIP ════ -->
+    <section class="lx-current" id="lx-current">
+      <div class="lx-current-grid">
+        <div class="lx-current-intro lx-fade">
+          <p class="lx-shead-eyebrow">Today</p>
+          <h2 class="lx-shead-title">Carrying It <em>Forward</em></h2>
+          <p class="lx-shead-lead">The acharyas guiding Chinmaya Yuva Kendra today &mdash; translating timeless wisdom into a living movement for the youth of a nation.</p>
+          <blockquote class="lx-current-quote">"The youth are not useless &mdash; they are used less."<span>Swami Chinmayananda</span></blockquote>
+        </div>
+        <div class="lx-current-cards lx-fade" id="lx-current-cards"></div>
+      </div>
+    </section>
+
+    <!-- ════ SECTION 4 · STATE COORDINATORS ════ -->
+    <section class="lx-network" id="lx-network">
+      <div class="lx-network-head lx-fade">
+        <div>
+          <p class="lx-shead-eyebrow">The Network</p>
+          <h2 class="lx-shead-title">State <em>Coordinators</em></h2>
+          <p class="lx-shead-lead">Regional leadership carrying CHYK forward across India, state by state.</p>
+        </div>
+      </div>
+      <div style="padding: 4rem 2rem; text-align: center;">
+        <p style="font-family: 'Syne', sans-serif; font-size: clamp(1.1rem, 2vw, 1.4rem); color: rgba(255,255,255,0.45); letter-spacing: 0.05em;">Details Coming Soon</p>
+      </div>
+    </section>
+
+
+  </main>
+
+  <!-- Profile Modal -->
+  <div class="modal-overlay" id="leaders-modal" style="visibility:hidden;" role="dialog" aria-modal="true" aria-labelledby="leaders-modal-name">
+    <div class="modal-box leaders-modal-box">
+      <button class="modal-close" onclick="window.CHYK.closeModal('leaders-modal')" aria-label="Close">&times;</button>
+      <div class="modal-body leaders-modal-body">
+        <div class="modal-img-col">
+          <div class="profile-img-placeholder large leaders-placeholder" id="leaders-modal-img">
+            <span id="leaders-modal-initial"></span>
+          </div>
+        </div>
+        <div class="modal-info-col">
+          <span class="modal-tag leaders-tag" id="leaders-modal-cat"></span>
+          <h2 class="modal-name" id="leaders-modal-name"></h2>
+          <p class="modal-role" id="leaders-modal-role"></p>
+          <p class="modal-bio" id="leaders-modal-bio"></p>
+          <div class="modal-connection">
+            <p class="modal-connection-label">CHYK Connection</p>
+            <p class="modal-connection-text" id="leaders-modal-connection"></p>
+          </div>
+          <div class="modal-tags" id="leaders-modal-tags"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK" class="footer-logo" style="height:44px;object-fit:contain;">
+        <p class="footer-tagline">Find Yourself.</p>
+        <p class="footer-desc">The global youth wing of Chinmaya Mission, empowering young seekers worldwide.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Navigate</h5>
+          <a href="about.html">About CHYK</a>
+          <a href="activities.html">Activities</a>
+          <a href="events.html">Events</a>
+          <a href="join.html">Join CHYK</a>
+        </div>
+        <div class="footer-col">
+          <h5>People</h5>
+          <a href="leaders.html">CHYK Leaders</a>
+          <a href="alumni.html">CHYK Alumni</a>
+          <a href="wings.html">Centres</a>
+        </div>
+        <div class="footer-col">
+          <h5>Connect</h5>
+          <a href="social.html">Social Media</a>
+          <a href="content-hub.html">Content Hub</a>
+          <a href="magazine.html">Magazine</a>
+          <a href="https://www.chinmayamission.com" target="_blank" rel="noopener">Chinmaya Mission</a>
+        </div>
+      </div>
+      <div class="footer-social-col">
+        <a href="#" class="footer-social-icon" aria-label="Instagram">IG</a>
+        <a href="#" class="footer-social-icon" aria-label="YouTube">YT</a>
+        <a href="#" class="footer-social-icon" aria-label="Facebook">FB</a>
+        <a href="#" class="footer-social-icon" aria-label="Twitter">X</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 CHYK &mdash; Chinmaya Yuva Kendra. All rights reserved.</p>
+      <p>A wing of <a href="https://www.chinmayamission.com" target="_blank" rel="noopener">Chinmaya Mission</a></p>
+    </div>
+  </footer>
+
+  <script src="js/base.js" defer></script>
+  <script src="data/leadersData.js?v=14" defer></script>
+  <script src="js/leaders.js?v=14" defer></script>
+    <script src="js/mobile-fun.js" defer></script>
+</body>
+</html>
+
+
+
+

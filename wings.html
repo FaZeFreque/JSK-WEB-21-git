@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHYK | Centres</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;700&family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pages.css?v=2">
+  <link rel="stylesheet" href="css/mobile-fix.css?v=6">
+  <link rel="stylesheet" href="css/desktop-extra.css">
+  <link rel="stylesheet" href="css/premium-upgrade.css?v=4">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js" defer></script>
+</head>
+<body>
+  <div class="persistent-chyk-logo" style="position:fixed;top:-15px;left:40px;z-index:999999;opacity:1;pointer-events:none;">
+    <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK Logo" style="height:140px;object-fit:contain;filter:brightness(0) invert(1);">
+  </div>
+  <div class="cursor-dot"></div><div class="cursor-ring"></div><div class="page-transition-overlay"></div>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-top"><nav class="mobile-nav-links"></nav><a href="join.html" class="mobile-cta">Join CHYK</a></div>
+    <p class="mobile-menu-footer">CHYK - Chinmaya Yuva Kendra</p>
+  </div>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo"><img src="assets/site/branding/chyk-logo-white.png" alt="CHYK" class="logo-img"><span class="logo-text">CHYK</span></a>
+      <nav class="desktop-nav"></nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="page-wrapper">
+    <section class="page-hero centres-hero">
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <p class="page-hero-eyebrow"><span class="eyebrow-dot"></span> Find Your Community</p>
+        <h1 class="page-hero-title">CHYK<br><span class="text-gold">Centres</span></h1>
+        <p class="page-hero-subtitle">Find a CHYK community near you and connect with local study groups, events, camps, and opportunities to serve.</p>
+      </div>
+      <div class="page-hero-big-text">NEAR</div>
+    </section>
+
+    <section class="section wings-grid-section">
+      <div class="container">
+        <div class="wings-intro centres-directory-intro">
+          <p class="section-eyebrow" style="justify-content:center;"><span class="eyebrow-dot"></span> Across India and Beyond</p>
+          <h2 class="section-title centres-directory-title gsap-reveal">A Local Doorway Into the <span class="text-gold">CHYK Family</span></h2>
+          <p class="centres-intro-copy">Search the directory by region. Each centre can guide you towards nearby classes, activities, events, and coordinators.</p>
+        </div>
+        <div class="wings-category-tabs" id="wings-cat-tabs">
+          <button class="filter-tab active" data-filter="all">All Centres</button>
+          <button class="filter-tab" data-filter="West India">West India</button>
+          <button class="filter-tab" data-filter="North India">North India</button>
+          <button class="filter-tab" data-filter="South India">South India</button>
+        </div>
+        <div class="wings-grid" id="wings-grid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container wings-involve-grid">
+        <div class="gsap-reveal-left">
+          <p class="section-eyebrow"><span class="eyebrow-dot"></span> Cannot Find Your City?</p>
+          <h2 class="section-title centres-connect-title">We Will Help You <span class="text-gold">Connect</span></h2>
+          <div class="gold-line"></div>
+          <p class="centres-connect-copy">The directory will continue to grow. Share your location through the Join CHYK form and a coordinator will help connect you with the nearest active community or online programme.</p>
+          <div class="flex gap-sm mt-md"><a href="join.html" class="btn btn-primary magnetic-btn">Join</a></div>
+        </div>
+        <div class="centres-help-card gsap-reveal-right">
+          <p class="centres-help-label">How Centres Help</p>
+          <ul><li>Local weekly study and discussion groups</li><li>Camps, yatras, workshops, and cultural programmes</li><li>Seva projects and volunteering opportunities</li><li>Connections with local mentors and coordinators</li><li>Online options when no nearby group is available</li></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><img src="assets/site/branding/chyk-logo-white.png" alt="CHYK" class="footer-logo"><p class="footer-tagline">Find Yourself.</p><p class="footer-desc">The global youth wing of Chinmaya Mission, empowering young seekers worldwide.</p></div>
+      <div class="footer-links">
+        <div class="footer-col"><h5>Navigate</h5><a href="about.html">About CHYK</a><a href="activities.html">Activities</a><a href="events.html">Events</a><a href="join.html">Join CHYK</a></div>
+        <div class="footer-col"><h5>Explore</h5><a href="content-hub.html">Content Hub</a><a href="talks-and-articles.html">Talks & Articles</a><a href="magazine.html">Publications</a><a href="art.html">Art</a></div>
+        <div class="footer-col"><h5>Connect</h5><a href="social.html">Social Media</a><a href="wings.html">Centres</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2024 CHYK - Chinmaya Yuva Kendra. All rights reserved.</p><p>A wing of Chinmaya Mission</p></div>
+  </footer>
+
+  <script src="data/centres.js" defer></script>
+  <script src="js/base.js" defer></script>
+  <script src="js/wings.js" defer></script>
+  <script src="js/mobile-fun.js" defer></script>
+</body>
+</html>
+
+
+

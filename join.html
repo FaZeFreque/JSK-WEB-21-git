@@ -1,0 +1,331 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHYK | Join</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;700&family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pages.css?v=2">
+  <link rel="stylesheet" href="css/mobile-fix.css?v=6">
+  <link rel="stylesheet" href="css/desktop-extra.css">
+  <link rel="stylesheet" href="css/premium-upgrade.css?v=4">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js" defer></script>
+</head>
+<body>
+        <!-- Persistent Huge CHYK Logo -->
+        <div class="persistent-chyk-logo" style="position: fixed; top: -15px; left: 40px; z-index: 999999; opacity: 1; pointer-events: none;">
+            <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK Logo" style="height: 140px; object-fit: contain; filter: brightness(0) invert(1);">
+        </div>
+
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div class="page-transition-overlay"></div>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-top">
+      <nav class="mobile-nav-links">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="about.html" class="mobile-nav-link">About</a>
+        <a href="activities.html" class="mobile-nav-link">Activities</a>
+        <a href="events.html" class="mobile-nav-link">Events</a>
+        <a href="content-hub.html" class="mobile-nav-link">Content Hub</a>
+        <a href="talks-and-articles.html" class="mobile-nav-link">Talks</a>
+        <a href="magazine.html" class="mobile-nav-link">Magazine</a>
+        <a href="art.html" class="mobile-nav-link">Art</a>
+        <a href="social.html" class="mobile-nav-link">Social</a>
+        <a href="wings.html" class="mobile-nav-link">Centres</a>
+        </nav>
+      <a href="join.html" class="mobile-cta">Join CHYK →</a>
+    </div>
+    <p class="mobile-menu-footer">CHYK — Chinmaya Yuva Kendra © 2024</p>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo">
+        <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK" class="logo-img">
+        <span class="logo-text">CHYK</span>
+      </a>
+      <nav class="desktop-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="activities.html" class="nav-link">Activities</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="content-hub.html" class="nav-link">Content Hub</a>
+        <div class="nav-more-wrapper">
+          <button class="nav-more-trigger nav-link">More <span class="nav-arrow">↓</span></button>
+          <div class="nav-dropdown">
+            <a href="talks-and-articles.html">Talks & Articles</a>
+            <a href="magazine.html">Magazine</a>
+            <a href="art.html">Art</a>
+            <a href="social.html">Social</a>
+            <a href="wings.html">Centres</a>
+          </div>
+        </div>
+        <a href="join.html" class="nav-link nav-cta magnetic-btn">Join CHYK</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-wrapper">
+
+    <!-- Hero -->
+    <section class="page-hero">
+      <div class="page-hero-overlay" style="background:linear-gradient(135deg,rgba(5,5,5,0.97) 0%,rgba(5,5,5,0.7) 60%,rgba(201,162,74,0.08) 100%);"></div>
+      <div class="page-hero-content">
+        <p class="page-hero-eyebrow"><span class="eyebrow-dot"></span> Begin Your Journey</p>
+        <h1 class="page-hero-title">Join<br><span class="text-gold">CHYK</span></h1>
+        <p class="page-hero-subtitle">Take the first step toward a life of purpose, community, and self-discovery. CHYK welcomes every young seeker aged 14–28.</p>
+      </div>
+      <div class="page-hero-big-text">JOIN</div>
+    </section>
+
+    <!-- Why Join -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center" style="margin-bottom:3.5rem;">
+          <p class="section-eyebrow" style="justify-content:center;"><span class="eyebrow-dot"></span> Why CHYK</p>
+          <h2 class="section-title gsap-reveal">What You <span class="text-gold">Gain</span></h2>
+        </div>
+        <div class="why-grid" data-stagger>
+          <div class="why-card">
+            <div class="why-card-image"><img src="assets/join/01-teachings.webp" alt="CHYK teachings and study" loading="lazy" decoding="async"></div>
+            <h3>Teachings. Not Preachings.</h3>
+            <p>Access structured study of Upanishads, Bhagavad Gita, and Swami Chinmayananda's teachings through weekly classes and residential camps.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card-image"><img src="assets/join/02-leadership.webp" alt="Leadership development at a CHYK workshop" loading="lazy" decoding="async"></div>
+            <h3>Awaken the Leader Within</h3>
+            <p>CHYK fosters leadership through training, workshops, and nation-building projects, enabling you to inspire and guide others towards their potential and spiritual growth.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card-image"><img src="assets/join/03-yatras.webp" alt="CHYK trek and yatra" loading="lazy" decoding="async"></div>
+            <h3>Kailash, Kedarnath, Kanyakumari</h3>
+            <p>From Himalayan yatras to national conventions, CHYK offers experiences that challenge you, inspire you, and stay with you long after they are over.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card-image"><img src="assets/join/04-community.webp" alt="CHYK community at a national camp" loading="lazy" decoding="async"></div>
+            <h3>Bonds Beyond Borders</h3>
+            <p>50,000 young seekers across 12 countries. Wherever you go, you will find a community that feels familiar.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card-image"><img src="assets/join/05-spotlight.webp" alt="Creative expression and performance at CHYK" loading="lazy" decoding="async"></div>
+            <h3>Find Your Spotlight</h3>
+            <p>From theatre and music to art and Udghosh, CHYK gives you a stage to share your talents and celebrate culture.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card-image"><img src="assets/join/06-service.webp" alt="CHYK service and outreach" loading="lazy" decoding="async"></div>
+            <h3>Service Above Self</h3>
+            <p>Take part in YEP, community outreach, and seva initiatives that allow you to contribute to something larger than yourself.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join Form -->
+    <section class="section" style="background:#000; border-top:1px solid rgba(255,255,255,0.05);" id="form-section">
+      <div class="container">
+        <div class="join-layout">
+
+          <!-- Info Panel -->
+          <div class="join-info gsap-reveal-left">
+            <p class="section-eyebrow"><span class="eyebrow-dot"></span> Membership</p>
+            <h2 class="section-title" style="font-size:clamp(2rem,4vw,3rem);">Ready to <span class="text-gold">Begin?</span></h2>
+            <div class="gold-line"></div>
+            <p>Fill out the form and a CHYK coordinator will reach out to welcome you. Membership is free and open to all young seekers aged 14–28.</p>
+
+            <div class="join-info-steps">
+              <div class="join-step">
+                <span class="join-step-num">01</span>
+                <div>
+                  <h4>Fill the Form</h4>
+                  <p>Share your basic details and current location.</p>
+                </div>
+              </div>
+              <div class="join-step">
+                <span class="join-step-num">02</span>
+                <div>
+                  <h4>Connect With CHYK</h4>
+                  <p>A coordinator will reach out and guide you towards suitable programmes.</p>
+                </div>
+              </div>
+              <div class="join-step">
+                <span class="join-step-num">03</span>
+                <div>
+                  <h4>Attend Your First Activity</h4>
+                  <p>Join a study class, camp, or event. Experience the CHYK community first-hand.</p>
+                </div>
+              </div>
+              <div class="join-step">
+                <span class="join-step-num">04</span>
+                <div>
+                  <h4>Find Yourself</h4>
+                  <p>You're home. Dive deep into the journey of self-discovery.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="join-faq" style="margin-top:2.5rem;">
+              <h4 style="margin-bottom:1rem; font-size:0.75rem; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:rgba(255,255,255,0.3);">Common Questions</h4>
+
+              <div class="accordion-item">
+                <button class="accordion-trigger">Is CHYK membership free?</button>
+                <div class="accordion-body">
+                  <p>Membership itself is free. Individual programmes, camps, and events may have participation fees that vary by centre and activity.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button class="accordion-trigger">What age groups can join?</button>
+                <div class="accordion-body">
+                  <p>Pre-CHYK is for ages 14–17. CHYK is for ages 18–28. Some centres may have flexibility — check with your local centre.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button class="accordion-trigger">Do I need to be Hindu to join?</button>
+                <div class="accordion-body">
+                  <p>CHYK welcomes young seekers from all backgrounds. Vedanta is a universal philosophy — its wisdom belongs to all of humanity.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button class="accordion-trigger">Can I participate online?</button>
+                <div class="accordion-body">
+                  <p>Yes. CHYK has an active online community and remote learning programmes, including virtual events and study opportunities.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button class="accordion-trigger">What volunteering options does CHYK offer?</button>
+                <div class="accordion-body">
+                  <p>You can lead weekly study groups, manage social media, organise youth camps, join community-service projects, or apply for the year-long residential Youth Empowerment Program.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button class="accordion-trigger">What happens during a typical weekly session?</button>
+                <div class="accordion-body">
+                  <p>We discuss relevant life topics, study practical spiritual texts, and meditate. It is an interactive, open forum where you can freely question concepts, share modern perspectives, and grow steadily.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button class="accordion-trigger">Can I join if I am working full-time?</button>
+                <div class="accordion-body">
+                  <p>Absolutely. Most study groups and workshops are scheduled on weekends or weekday evenings. The programs are flexible and designed to fit a busy student or professional lifestyle.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button class="accordion-trigger">What volunteer initiatives can I support directly?</button>
+                <div class="accordion-body">
+                  <p>You can lead slum-education programs, organise blood drives, manage mobile medical clinics, or volunteer onsite at regional branches of CORD, Chinmaya Mission's organisation dedicated to rural development and empowerment.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Multi-step Form -->
+          <div class="join-form-wrap gsap-reveal-right">
+
+            <!-- Google Form CTA (replaces the native multi-step form) -->
+            <div class="join-cta-card">
+              <div class="join-cta-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6M9 9h1"/></svg>
+              </div>
+              <h3 class="join-cta-title">Ready to join CHYK?</h3>
+              <p class="join-cta-text">Fill out our quick membership form and a CHYK coordinator will reach out to you within 3–5 working days.</p>
+              <a href="https://forms.gle/your-form-link"
+                 class="btn btn-primary magnetic-btn join-cta-btn"
+                 target="_blank" rel="noopener">
+                Fill out the Google Form
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </a>
+              <p class="join-cta-note">Opens in a new tab · takes about 3 minutes</p>
+            </div>
+
+            <form class="join-form" id="join-form" novalidate style="display:none;"></form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center" style="margin-bottom:2.5rem;">
+          <p class="section-eyebrow" style="justify-content:center;"><span class="eyebrow-dot"></span> Stories</p>
+          <h2 class="section-title gsap-reveal">What CHYKers <span class="text-gold">Say</span></h2>
+        </div>
+        <div class="testimonials-grid" id="testimonials-grid" data-stagger>
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK" class="footer-logo">
+        <p class="footer-tagline">Find Yourself.</p>
+        <p class="footer-desc">The global youth wing of Chinmaya Mission, empowering young seekers worldwide.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Navigate</h5>
+          <a href="about.html">About CHYK</a>
+          <a href="activities.html">Activities</a>
+          <a href="events.html">Events</a>
+          <a href="join.html">Join CHYK</a>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="content-hub.html">Content Hub</a>
+          <a href="talks-and-articles.html">Talks & Articles</a>
+          <a href="magazine.html">Magazine</a>
+          <a href="art.html">Art</a>
+        </div>
+        <div class="footer-col">
+          <h5>Connect</h5>
+          <a href="social.html">Social Media</a>
+          <a href="wings.html">Centres</a>
+          <a href="https://www.chinmayamission.com" target="_blank" rel="noopener">Chinmaya Mission</a>
+        </div>
+      </div>
+      <div class="footer-social-col">
+        <a href="#" class="footer-social-icon">IG</a>
+        <a href="#" class="footer-social-icon">YT</a>
+        <a href="#" class="footer-social-icon">FB</a>
+        <a href="#" class="footer-social-icon">X</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 CHYK — Chinmaya Yuva Kendra. All rights reserved.</p>
+      <p>A wing of <a href="https://www.chinmayamission.com" target="_blank" rel="noopener">Chinmaya Mission</a></p>
+    </div>
+  </footer>
+
+  <script src="data/testimonials.js" defer></script>
+  <script src="js/base.js" defer></script>
+  <script src="js/join.js" defer></script>
+    <script src="js/mobile-fun.js" defer></script>
+</body>
+</html>
+
+
+
+

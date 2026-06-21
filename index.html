@@ -1,0 +1,1068 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHYK | Home</title>
+    <link rel="stylesheet" href="css/home.css?v=2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;700&family=Anton&display=swap"
+        rel="stylesheet">
+
+    <!-- GSAP & Lenis -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js" defer></script>
+    <!-- Shared base styles (nav, footer, components) -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/pages.css?v=2">
+    <link rel="stylesheet" href="css/mobile-fix.css?v=6">
+  <link rel="stylesheet" href="css/desktop-extra.css">
+    <link rel="stylesheet" href="css/mobile-home.css">
+    <link rel="stylesheet" href="css/premium-upgrade.css?v=4">
+</head>
+
+<body>
+        <!-- Persistent Huge CHYK Logo -->
+        <div class="persistent-chyk-logo" style="position: fixed; top: -15px; left: 40px; z-index: 999999; opacity: 0; pointer-events: none;">
+            <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK Logo" style="height: 140px; object-fit: contain; filter: brightness(0) invert(1);">
+        </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-ring"></div>
+    </div>
+
+    <!-- Initial Text Loading Screen -->
+    <div class="loading-screen">
+        <h1 class="loading-text">CHYK</h1>
+    </div>
+
+    <!-- Mobile Menu (shared) -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-top">
+            <nav class="mobile-nav-links">
+                <a href="index.html" class="mobile-nav-link">Home</a>
+                <a href="about.html" class="mobile-nav-link">About</a>
+                <a href="activities.html" class="mobile-nav-link">Activities</a>
+                <a href="events.html" class="mobile-nav-link">Events</a>
+                <a href="content-hub.html" class="mobile-nav-link">Content Hub</a>
+                <a href="talks-and-articles.html" class="mobile-nav-link">Talks</a>
+                <a href="magazine.html" class="mobile-nav-link">Magazine</a>
+                <a href="art.html" class="mobile-nav-link">Art</a>
+                <a href="social.html" class="mobile-nav-link">Social</a>
+                <a href="wings.html" class="mobile-nav-link">Centres</a>
+                <a href="leaders.html" class="mobile-nav-link">Leaders</a>
+                <a href="alumni.html" class="mobile-nav-link">Alumni</a>
+            </nav>
+            <a href="join.html" class="mobile-cta">Join CHYK →</a>
+        </div>
+        <p class="mobile-menu-footer">CHYK — Chinmaya Yuva Kendra © 2024</p>
+    </div>
+
+    <!-- Main Content wrapper -->
+    <div class="main-content">
+
+        <!-- Header / Nav — .nav class kept for GSAP compatibility; site-header for new CSS -->
+        <header class="nav site-header" id="site-header" style="opacity: 0; visibility: hidden;">
+            <div class="header-inner">
+                <a href="index.html" class="header-logo">
+                    <img src="assets/uploads/index/1781225987573-chyklogo-white.webp" alt="CHYK" class="logo-img" loading="lazy">
+                </a>
+                <nav class="desktop-nav">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="activities.html" class="nav-link">Activities</a>
+                    <a href="events.html" class="nav-link">Events</a>
+                    <a href="content-hub.html" class="nav-link">Content Hub</a>
+                    <div class="nav-more-wrapper">
+                        <button class="nav-more-trigger nav-link">More <span class="nav-arrow">↓</span></button>
+                        <div class="nav-dropdown">
+                            <a href="talks-and-articles.html">Talks & Articles</a>
+                            <a href="magazine.html">Magazine</a>
+                            <a href="art.html">Art</a>
+                            <a href="social.html">Social</a>
+                            <a href="wings.html">Centres</a>
+                            <a href="leaders.html">Leaders</a>
+                            <a href="alumni.html">Alumni</a>
+                        </div>
+                    </div>
+                    <a href="join.html" class="nav-link nav-cta magnetic-btn">Join</a>
+                </nav>
+                <button class="hamburger" id="hamburger" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </header>
+
+        <!-- MOBILE-ONLY HERO (≤1024px) — cinematic video hero -->
+        <section class="m-hero" aria-label="CHYK — Harnessing Youth Potential">
+            <!-- preload="none": mobile JS kicks playback; desktop (where this
+                 section is display:none) no longer downloads the file twice -->
+            <video class="m-hero-vid m-hero-vid-a is-active" muted playsinline webkit-playsinline
+                preload="none" disablepictureinpicture poster="assets/site/home/images/bg-pic.jpg">
+                <source data-src="assets/site/home/video/mobile-hero-bg.mp4" type="video/mp4">
+            </video>
+            <video class="m-hero-vid m-hero-vid-b" muted playsinline webkit-playsinline preload="none"
+                disablepictureinpicture aria-hidden="true">
+                <source data-src="assets/site/home/video/mobile-hero-bg.mp4" type="video/mp4">
+            </video>
+            <div class="m-hero-shade"></div>
+            <div class="m-hero-content">
+                <div class="m-hero-chips">
+                    <span class="m-chip">5M+ Youth Reached</span>
+                    <span class="m-chip">20 Countries</span>
+                    <span class="m-chip">120+ Centres</span>
+                    <span class="m-chip">50 Years of Legacy</span>
+                </div>
+                <h1 class="m-hero-title">HARNESSING<br><span class="m-gold">YOUTH POTENTIAL</span></h1>
+                <p class="m-hero-sub" style="font-style:italic; font-weight:700;">through dynamic spirituality</p>
+                <div class="m-hero-scroll"><span></span>Scroll Down</div>
+            </div>
+        </section>
+
+        <!-- MAIN HORIZONTAL EXPERIENCE -->
+        <section class="horizontal-experience">
+            <div class="horizontal-sticky">
+
+                <!-- FIXED BACKGROUND LAYERS (Shared across home and horizontal scroll) -->
+                <div class="hero-bg" style="position: absolute; width: 100vw; height: 100vh;">
+                    <!-- data-src: home.js attaches the source only on tiers
+                         that play video, so low-bandwidth users never fetch it -->
+                    <video class="hero-vid main-vid" muted loop playsinline preload="none">
+                        <source data-src="assets/site/home/video/bg-video.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <!-- Darkness Overlay & Flashlight Reveal -->
+                <div class="hero-darkness" style="position: absolute; width: 100vw; height: 100vh;">
+                    <svg width="100%" height="100%" style="position: absolute; top: 0; left: 0; pointer-events: none;">
+                        <defs>
+                            <radialGradient id="flashlight-grad" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="black" />
+                                <stop offset="40%" stop-color="#444" />
+                                <stop offset="75%" stop-color="#aaa" />
+                                <stop offset="100%" stop-color="white" />
+                            </radialGradient>
+                            <mask id="flashlight-mask">
+                                <rect width="100%" height="100%" fill="white" />
+                                <ellipse id="flashlight" cx="50%" cy="50%" rx="0" ry="0" fill="url(#flashlight-grad)" />
+                            </mask>
+                        </defs>
+                        <rect width="100%" height="100%" fill="#050505" mask="url(#flashlight-mask)" />
+                    </svg>
+                </div>
+
+                <!-- Preloader video (Ensured autoplay and higher z-index) -->
+                <video class="hero-vid preloader-vid" muted playsinline preload="none"
+                    style="z-index: 100; position: absolute; top: 0; left: 0; width: 100vw; height: 100vh; object-fit: cover;">
+                    <source data-src="./assets/site/home/video/preloader-main.mp4" type="video/mp4">
+                </video>
+
+                <!-- HERO CONTENT (HIDDEN TAGS) -->
+                <div class="hero-content">
+                    <div class="logo top-left" style="position: absolute; top: -15px; left: 40px;">
+                        <img src="assets/site/branding/chinmaya-logo.png" alt="Chinmaya Logo" style="height: 140px; object-fit: contain;">
+                    </div>
+                    <div class="hero-tag top-right">EST. 1975 / CHYK INDIA</div>
+                    <div class="hero-main" style="mix-blend-mode: difference;">
+                        <h1 class="hero-title"
+                            style="color: #ffffff; font-size: 4.5vw; line-height: 1.1; text-align: center; font-weight: 800; letter-spacing: -1px;">
+                            HARNESSING<br>
+                            <span class="gold-text" style="animation: none; text-shadow: none; white-space: nowrap; display: inline-block;">YOUTH POTENTIAL</span>
+                        </h1>
+                        <p class="hero-subtitle" style="font-family:inherit; font-weight:800; font-size:clamp(1rem,2vw,1.5rem); letter-spacing:0.02em; opacity:0.9;">through dynamic spirituality</p>
+                    </div>
+                    <div class="floating-node" style="top: 25%; left: 15%;">5M+ YOUTH REACHED</div>
+                    <div class="floating-node" style="top: 70%; left: 80%;">20 COUNTRIES</div>
+                    <div class="floating-node" style="top: 35%; left: 82%;">120+ CENTRES</div>
+                    <div class="floating-node" style="top: 75%; left: 20%;">50 YEARS OF LEGACY</div>
+                    <div class="scroll-indicator" style="mix-blend-mode: normal;">SCROLL DOWN</div>
+                </div>
+
+                <!-- Background Moving Particles (Fixed across entire scroll) -->
+                <canvas id="bg-particles"
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 25; pointer-events: none; opacity: 0;"></canvas>
+
+                <div class="horizontal-track" style="position: relative; z-index: 30; height: 100vh;">
+
+                    <!-- Increased spacer width to 150vw to keep frames off-screen initially -->
+                    <div class="slide hero-slide"
+                        style="background: transparent; width: 150vw; height: 100vh; flex-shrink: 0; pointer-events: none;">
+                        <article class="chyk-objective-panel">
+                            <div class="chyk-objective-image"><img src="assets/gurudev/objective-chyk.webp" alt="Pujya Gurudev Swami Chinmayananda" loading="eager"></div>
+                            <div class="chyk-objective-copy">
+                                <p class="chyk-objective-eyebrow">Objective of CHYK</p>
+                                <blockquote>Youth is a stage in human development when the personality is bursting with energy, enthusiasm, and dynamism. This is also a phase in life when receptivity and retention are at the optimum. What youth require is a clear vision of a goal in life and exercises for the cultivation of the right values of life to enable them to mold their personality and harness their inner resources along constructive channels. This systematic preparation alone can equip the youth to face the challenges of life with a smile. This essential training of youth for leadership in life is being successfully accomplished through the Chinmaya Yuva Kendra.</blockquote>
+                                <cite>Pujya Gurudev Swami Chinmayananda</cite>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Lando Style Scrapbook Gallery -->
+                    <div class="scrapbook-track">
+                        <!-- Background Decorative Elements (Reduced for clarity) -->
+                        <div class="bg-stuff"
+                            style="position: absolute; left: 100vw; top: 20vh; opacity: 0.1; font-size: 10vw; font-family: 'Syne'; font-weight: 800; color: #fff; pointer-events: none; z-index: 1;">
+                            01</div>
+                        <div class="bg-stuff"
+                            style="position: absolute; left: 500vw; top: 10vh; opacity: 0.05; font-size: 10vw; font-family: 'Syne'; font-weight: 800; color: #fff; pointer-events: none; z-index: 0;">
+                            EVOLVE</div>
+                        <div class="bg-stuff"
+                            style="position: absolute; left: 900vw; top: 70vh; opacity: 0.05; font-size: 10vw; font-family: 'Syne'; font-weight: 800; color: #fff; pointer-events: none; z-index: 0;">
+                            LEGACY</div>
+
+                        <!-- Topographic Map Background -->
+                        <svg class="scrapbook-svg topographic-map" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+                            <defs>
+                                <filter id="gooey">
+                                    <feGaussianBlur in="SourceGraphic" stdDeviation="0" result="blur" />
+                                    <feColorMatrix in="blur" mode="matrix"
+                                        values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -10" result="gooey" />
+                                    <feComposite in="SourceGraphic" in2="gooey" operator="atop" />
+                                </filter>
+                            </defs>
+                            <g filter="url(#gooey)">
+                                <path class="topo-line" d="M-100,200 C150,100 350,300 500,200 S850,100 1100,200"
+                                    stroke="var(--gold)" fill="none" opacity="0.4" stroke-width="4" />
+                                <path class="topo-line" d="M-100,400 C200,300 400,500 600,400 S800,300 1100,400"
+                                    stroke="var(--gold)" fill="none" opacity="0.3" stroke-width="4" />
+                                <path class="topo-line" d="M-100,600 C100,500 300,700 500,600 S900,500 1100,600"
+                                    stroke="var(--gold)" fill="none" opacity="0.4" stroke-width="4" />
+                                <path class="topo-line" d="M-100,800 C250,700 450,900 700,800 S950,700 1100,800"
+                                    stroke="var(--gold)" fill="none" opacity="0.3" stroke-width="4" />
+                                <circle class="topo-line" cx="200" cy="300" r="30" stroke="var(--gold)" fill="none"
+                                    opacity="0.2" stroke-width="3" />
+                                <circle class="topo-line" cx="500" cy="500" r="50" stroke="var(--gold)" fill="none"
+                                    opacity="0.2" stroke-width="3" />
+                                <circle class="topo-line" cx="800" cy="700" r="40" stroke="var(--gold)" fill="none"
+                                    opacity="0.2" stroke-width="3" />
+                            </g>
+                        </svg>
+
+                        <!-- Items (Tighter Spacing for Dense Experience) -->
+                        <div class="scrapbook-item size-detail y-top" style="left: 5vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 01</div>
+                            <img src="assets/uploads/index/1781765304941-img-20260618-wa0047.webp" alt="CHYK youth in action — horizontal journey frame 1" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="text-holder y-bot" style="left: 25vw;">
+                            <h2>Path of Self-Discovery</h2>
+                            <p>To bring together young seekers on their path of self-discovery.</p>
+                        </div>
+
+                        <div class="scrapbook-item size-standard y-mid" style="left: 55vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 02</div>
+                            <img src="assets/uploads/index/1781764629671-img-20260618-wa0054.webp" alt="CHYK youth in action — horizontal journey frame 2" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="text-holder y-top" style="left: 85vw;">
+                            <h2>Character &amp; Intellectual Growth</h2>
+                            <p>To provide a platform for self-unfoldment, intellect enrichment, and character building.</p>
+                        </div>
+
+                        <div class="scrapbook-item size-detail y-bot" style="left: 115vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 03</div>
+                            <img src="assets/uploads/index/1781764871718-img-20260618-wa0028.webp" alt="CHYK youth in action — horizontal journey frame 3" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="scrapbook-item size-hero y-mid" style="left: 145vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 04</div>
+                            <img src="assets/scroll/scroll-4.jpg" alt="CHYK youth in action — horizontal journey frame 4" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="text-holder y-bot" style="left: 195vw;">
+                            <h2>Understanding Sanatana Dharma</h2>
+                            <p>To answer the inquisitive youth through systematic study and service of Sanatana Dharma.</p>
+                        </div>
+
+                        <div class="text-holder y-bot" style="left: 250vw;">
+                            <h2>Holistic Transformation</h2>
+                            <p>To bring about complete individual transformation across physical, emotional, and spiritual levels.</p>
+                        </div>
+
+                        <div class="scrapbook-item size-standard y-top" style="left: 230vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 05</div>
+                            <img src="assets/uploads/index/1781765916637-crs08753-jpg.webp" alt="CHYK youth in action — horizontal journey frame 5" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="scrapbook-item size-detail y-mid" style="left: 265vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 06</div>
+                            <img src="assets/uploads/index/1781765584458-crs08191-jpg.webp" alt="CHYK youth in action — horizontal journey frame 6" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="scrapbook-item size-standard y-bot" style="left: 295vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 07</div>
+                            <img src="assets/scroll/scroll-7.jpg" alt="CHYK youth in action — horizontal journey frame 7" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="scrapbook-item size-detail y-top" style="left: 330vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 08</div>
+                            <img src="assets/uploads/index/1781764806691-img-20260618-wa0004.webp" alt="CHYK youth in action — horizontal journey frame 8" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="text-holder y-mid" style="left: 360vw;">
+                            <h2>Clarity of Life's Purpose</h2>
+                            <p>To develop in the youth a clear, unwavering vision of the true goal of life.</p>
+                        </div>
+
+                        <div class="scrapbook-item size-detail y-bot" style="left: 395vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 09</div>
+                            <img src="assets/uploads/index/1781765338322-img-20260618-wa0039.webp" alt="CHYK youth in action — horizontal journey frame 9" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="scrapbook-item size-standard y-mid" style="left: 430vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 10</div>
+                            <img src="assets/uploads/index/1781765234904-img-20260618-wa0015.webp" alt="CHYK youth in action — horizontal journey frame 10" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="scrapbook-item size-detail y-top" style="left: 465vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 11</div>
+                            <img src="assets/uploads/index/1781765463792-whatsapp-image-2026-06-15-at-23-16-41.webp" alt="CHYK youth in action — horizontal journey frame 11" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="scrapbook-item size-standard y-bot" style="left: 495vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 12</div>
+                            <img src="assets/uploads/index/1781764914273-img-20260618-wa0062.webp" alt="CHYK youth in action — horizontal journey frame 12" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="text-holder y-top" style="left: 515vw;">
+                            <h2>Creative Value Cultivation</h2>
+                            <p>To mold personalities and channel inner resources into creative and constructive outlets.</p>
+                        </div>
+
+                        <div class="scrapbook-item size-detail y-mid" style="left: 535vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 13</div>
+                            <img style="object-position: 49% 30%; object-fit: cover" src="assets/uploads/index/1781765154533-img-20260618-wa0063.webp" alt="CHYK youth in action — horizontal journey frame 13" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="scrapbook-item size-standard y-top" style="left: 565vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 14</div>
+                            <img src="assets/scroll/scroll-14.jpg" alt="CHYK youth in action — horizontal journey frame 14" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="text-holder y-bot" style="left: 600vw;">
+                            <h2>Nationalistic Citizenship</h2>
+                            <p>To inculcate a strong vision for India and build aggressively good citizens.</p>
+                        </div>
+
+                        <div class="scrapbook-item size-detail y-mid" style="left: 645vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 15</div>
+                            <img src="assets/scroll/scroll-15.jpg" alt="CHYK youth in action — horizontal journey frame 15" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="scrapbook-item size-standard y-bot" style="left: 675vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 16</div>
+                            <img src="assets/uploads/index/1781765425242-img-20260618-wa0060.webp" alt="CHYK youth in action — horizontal journey frame 16" loading="lazy" decoding="async">
+                        </div>
+
+                        <div class="text-holder y-mid" style="left: 710vw;">
+                            <h2>Leadership for the Mission</h2>
+                            <p>To create and nurture the next rung of dynamic leaders in Chinmaya Mission.</p>
+                        </div>
+
+                        <div class="scrapbook-item size-hero y-bot" style="left: 750vw;">
+                            <div class="scrapbook-text">CHYK ARCHIVE, 17</div>
+                            <img src="assets/scroll/scroll-17.jpg" alt="CHYK youth in action — horizontal journey frame 17" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- MOBILE-ONLY: THE JOURNEY — swipe-to-throw card deck (≤1024px) -->
+        <section class="m-journey" aria-label="The CHYK journey deck">
+            <div class="m-journey-head">
+                <p class="m-path-eyebrow">Chapter One // The Journey</p>
+                <h2 class="m-journey-title">THE ARCHIVE IS IN<br><span class="m-gold">YOUR HANDS.</span></h2>
+                <p class="m-journey-hint">Drag a card. Throw it. History flies.</p>
+            </div>
+            <div class="m-deck idle" id="m-deck">
+                <figure class="m-deck-card">
+                    <img src="assets/home-horizontal/01-mobile.webp" alt="Gurudev addressing a CHYK gathering" loading="lazy" draggable="false" style="object-position: 10% 50%;">
+                    <figcaption><span>01</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <div class="m-deck-card m-deck-quote">
+                    <h3>PATH OF <span class="m-gold">SELF-DISCOVERY</span></h3>
+                    <p>To bring together young seekers on their path of self-discovery.</p>
+                </div>
+                <figure class="m-deck-card">
+                    <img src="assets/home-horizontal/02-mobile.webp" alt="Gurudev with young CHYK members" loading="lazy" draggable="false" style="object-position: 88% 50%;">
+                    <figcaption><span>02</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <figure class="m-deck-card">
+                    <img class="archive-contain" src="assets/home-horizontal/03-mobile.webp" alt="Early CHYK group photograph" loading="lazy" draggable="false">
+                    <figcaption><span>03</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <div class="m-deck-card m-deck-quote">
+                    <h3>CHARACTER &amp; <span class="m-gold">INTELLECTUAL GROWTH</span></h3>
+                    <p>To provide a platform for self-unfoldment, intellect enrichment, and character building.</p>
+                </div>
+                <figure class="m-deck-card">
+                    <img class="archive-contain" src="assets/home-horizontal/04-mobile.webp" alt="CHYK members on a motorcycle journey" loading="lazy" draggable="false">
+                    <figcaption><span>04</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <figure class="m-deck-card">
+                    <img class="archive-contain" src="assets/home-horizontal/05-mobile.webp" alt="CHYK motorcycle journey through India" loading="lazy" draggable="false">
+                    <figcaption><span>05</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <div class="m-deck-card m-deck-quote">
+                    <h3>UNDERSTANDING <span class="m-gold">SANATANA DHARMA</span></h3>
+                    <p>To answer the inquisitive youth through systematic study and service of Sanatana Dharma.</p>
+                </div>
+                <figure class="m-deck-card">
+                    <img class="archive-contain" src="assets/home-horizontal/06-mobile.webp" alt="CHYK members at the world's highest motorable road" loading="lazy" draggable="false">
+                    <figcaption><span>06</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <figure class="m-deck-card">
+                    <img src="assets/home-horizontal/07-mobile.webp" alt="Gurudev speaking at a CHYK event" loading="lazy" draggable="false" style="object-position: 50% 35%;">
+                    <figcaption><span>07</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <figure class="m-deck-card">
+                    <img class="archive-contain" src="assets/home-horizontal/08-mobile.webp" alt="All India CHYK office bearers conference" loading="lazy" draggable="false">
+                    <figcaption><span>08</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <div class="m-deck-card m-deck-quote">
+                    <h3>HOLISTIC <span class="m-gold">TRANSFORMATION</span></h3>
+                    <p>To bring about complete individual transformation across physical, emotional, and spiritual levels.</p>
+                </div>
+                <figure class="m-deck-card">
+                    <img src="assets/home-horizontal/09-mobile.webp" alt="Gurudev with CHYK members" loading="lazy" draggable="false" style="object-position: 25% 58%;">
+                    <figcaption><span>09</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <figure class="m-deck-card">
+                    <img class="archive-contain" src="assets/home-horizontal/10-mobile.webp" alt="CHYK community gathering" loading="lazy" draggable="false">
+                    <figcaption><span>10</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <div class="m-deck-card m-deck-quote">
+                    <h3>CLARITY OF <span class="m-gold">LIFE'S PURPOSE</span></h3>
+                    <p>To develop in the youth a clear, unwavering vision of the true goal of life.</p>
+                </div>
+                <figure class="m-deck-card">
+                    <img class="archive-contain" src="assets/home-horizontal/11-mobile.webp" alt="A CHYK cultural performance" loading="lazy" draggable="false">
+                    <figcaption><span>11</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <figure class="m-deck-card">
+                    <img class="archive-contain" src="assets/home-horizontal/12-mobile.webp" alt="A large international CHYK gathering" loading="lazy" draggable="false">
+                    <figcaption><span>12</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <div class="m-deck-card m-deck-quote">
+                    <h3>CREATIVE VALUE <span class="m-gold">CULTIVATION</span></h3>
+                    <p>To mold personalities and channel inner resources into creative and constructive outlets.</p>
+                </div>
+                <figure class="m-deck-card">
+                    <img class="archive-contain" src="assets/home-horizontal/13-mobile.webp" alt="CHYK members at a stage gathering" loading="lazy" draggable="false">
+                    <figcaption><span>13</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <figure class="m-deck-card">
+                    <img src="assets/home-horizontal/14-mobile.webp" alt="Gurudev at an All India CHYK conference" loading="lazy" draggable="false" style="object-position: 50% 45%;">
+                    <figcaption><span>14</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <figure class="m-deck-card">
+                    <img class="archive-contain" src="assets/home-horizontal/15-mobile.webp" alt="A speaker addressing a large CHYK audience" loading="lazy" draggable="false">
+                    <figcaption><span>15</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <div class="m-deck-card m-deck-quote">
+                    <h3>NATIONALISTIC <span class="m-gold">CITIZENSHIP</span></h3>
+                    <p>To inculcate a strong vision for India and build aggressively good citizens.</p>
+                </div>
+                <figure class="m-deck-card">
+                    <img class="archive-contain" src="assets/home-horizontal/16-mobile.webp" alt="CHYK participants together on stage" loading="lazy" draggable="false">
+                    <figcaption><span>16</span>CHYK ARCHIVE</figcaption>
+                </figure>
+                <div class="m-deck-card m-deck-quote">
+                    <h3>LEADERSHIP FOR <span class="m-gold">THE MISSION</span></h3>
+                    <p>To create and nurture the next rung of dynamic leaders in Chinmaya Mission.</p>
+                </div>
+                <figure class="m-deck-card m-deck-finale">
+                    <img class="archive-contain" src="assets/home-horizontal/17-mobile.webp" alt="An early CHYK discourse and gathering" loading="lazy" draggable="false">
+                    <figcaption><span>17</span>CHYK ARCHIVE</figcaption>
+                </figure>
+            </div>
+            <div class="m-deck-meta">
+                <button class="m-deck-arrow" id="m-deck-prev" aria-label="Previous card" type="button">&#8592;</button>
+                <span class="m-deck-count"><b id="m-deck-count">01</b> / <i id="m-deck-total">25</i></span>
+                <button class="m-deck-arrow" id="m-deck-next" aria-label="Next card" type="button">&#8594;</button>
+            </div>
+        </section>
+
+        <!-- 4. THE HORIZONTAL CAROUSEL & MILESTONE TEXT (Unified) -->
+        <section data-editor-label="Milestones & Archive">
+            <div class="chyk-core">
+            <div class="core-bg-text">MILESTONES</div>
+
+            <!-- MOBILE-ONLY heading — outside GSAP reach -->
+            <div class="m-milestones-head">
+                <p class="m-milestones-eyebrow">Chapter Four // The Movement</p>
+                <h2 class="m-milestones-title">MILESTONES<br>OF <span style="color:var(--gold,#c9a24a);">A MOVEMENT.</span></h2>
+                <div style="width:48px;height:3px;background:var(--gold,#c9a24a);margin-top:1.25rem;"></div>
+            </div>
+
+            <!-- MILESTONE TEXT (Pinned base — desktop only) -->
+            <div class="core-text-vertical" style="position: absolute; top: 15vh; left: 10vw; z-index: 1;">
+                <h2 class="core-title">
+                    MILESTONES<br>OF <span class="gold-text">A MOVEMENT.</span>
+                </h2>
+                <div class="core-line"></div>
+            </div>
+            <!-- HORIZONTAL WHITE GATES -->
+            <div class="chyk-gate chyk-gate-top"></div>
+            <div class="chyk-gate chyk-gate-bottom"></div>
+            
+            <!-- VOID CONTENT: Hidden beneath the white gates -->
+            <div id="ascent-archive" class="void-content" style="background: #000 url('assets/site/home/images/gurudev-bg.jpg') center/contain no-repeat;">
+                <div class="void-archive-brand" aria-label="CHYK Gurudev Archive">
+                    <img src="assets/site/branding/chyk-website-logo.png" alt="CHYK">
+                    <div><span>CHYK ARCHIVE</span><strong>FIND GURUDEV</strong></div>
+                </div>
+                
+                <!-- Darkness Overlay for the Void Reveal (Z-index 0) -->
+                <div class="void-darkness" style="position: absolute; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 0;">
+                    <canvas id="void-canvas" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; cursor: crosshair;"></canvas>
+                </div>
+                <!-- Text on top of the darkness (Z-index 10) -->
+                <div class="void-center-text void-game-card" style="z-index: 10; position: relative;">
+                    <span class="void-label">GURUDEV ARCHIVE // FIND THE MOMENT</span>
+                    <p id="void-game-question" class="void-game-question">Explore the archive.</p>
+                    <div class="void-game-actions">
+                        <span class="void-game-hint">Move to reveal. Click the image for another clue.</span>
+                        <button id="void-next-question" class="void-next-question" type="button">Next clue</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HORIZONTAL WHITE GATES -->
+            <!-- (Gates Removed - Replaced by Flashlight Reveal) -->
+
+            <div class="carousel-container">
+                <!-- Cards -->
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-fallback.jpeg" alt="Milestone" loading="lazy" decoding="async"></div>
+                    <div class="deck-content"><h4>MILESTONE 01</h4><p>GENESIS // 2020</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-1.jpg" alt="Milestone" loading="lazy" decoding="async" onerror="this.src='assets/site/home/images/milestone-fallback.jpeg'"></div>
+                    <div class="deck-content"><h4>MILESTONE 02</h4><p>ASSEMBLY // 2021</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-2.jpg" alt="Milestone" loading="lazy" decoding="async" onerror="this.src='assets/site/home/images/milestone-fallback.jpeg'"></div>
+                    <div class="deck-content"><h4>MILESTONE 03</h4><p>EXPANSION // 2022</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-3.jpg" alt="Milestone" loading="lazy" decoding="async" onerror="this.src='assets/site/home/images/milestone-fallback.jpeg'"></div>
+                    <div class="deck-content"><h4>MILESTONE 04</h4><p>ACCELERATE // 2023</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-fallback.jpeg" alt="Milestone" loading="lazy" decoding="async" onerror="this.src='assets/site/home/images/milestone-fallback.jpeg'"></div>
+                    <div class="deck-content"><h4>MILESTONE 05</h4><p>INCEPTION // 2024</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-fallback.jpeg" alt="Milestone" loading="lazy" decoding="async"></div>
+                    <div class="deck-content"><h4>MILESTONE 06</h4><p>SYNTHESIS // 2025</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-1.jpg" alt="Milestone" loading="lazy" decoding="async" onerror="this.src='assets/site/home/images/milestone-fallback.jpeg'"></div>
+                    <div class="deck-content"><h4>MILESTONE 07</h4><p>GLOBAL // 2026</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-2.jpg" alt="Milestone" loading="lazy" decoding="async" onerror="this.src='assets/site/home/images/milestone-fallback.jpeg'"></div>
+                    <div class="deck-content"><h4>MILESTONE 08</h4><p>ASCENSION // 2027</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-3.jpg" alt="Milestone" loading="lazy" decoding="async" onerror="this.src='assets/site/home/images/milestone-fallback.jpeg'"></div>
+                    <div class="deck-content"><h4>MILESTONE 09</h4><p>LEGACY // 2028</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-fallback.jpeg" alt="Milestone" loading="lazy" decoding="async"></div>
+                    <div class="deck-content"><h4>MILESTONE 10</h4><p>BEYOND // 2029</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-1.jpg" alt="Milestone" loading="lazy" decoding="async" onerror="this.src='assets/site/home/images/milestone-fallback.jpeg'"></div>
+                    <div class="deck-content"><h4>MILESTONE 11</h4><p>HORIZON // 2030</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-2.jpg" alt="Milestone" loading="lazy" decoding="async" onerror="this.src='assets/site/home/images/milestone-fallback.jpeg'"></div>
+                    <div class="deck-content"><h4>MILESTONE 12</h4><p>ECLIPSE // 2031</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-3.jpg" alt="Milestone" loading="lazy" decoding="async" onerror="this.src='assets/site/home/images/milestone-fallback.jpeg'"></div>
+                    <div class="deck-content"><h4>MILESTONE 13</h4><p>OMNIPRESENCE // 2032</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-fallback.jpeg" alt="Milestone" loading="lazy" decoding="async"></div>
+                    <div class="deck-content"><h4>MILESTONE 14</h4><p>NEXUS // 2033</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-1.jpg" alt="Milestone" loading="lazy" decoding="async" onerror="this.src='assets/site/home/images/milestone-fallback.jpeg'"></div>
+                    <div class="deck-content"><h4>MILESTONE 15</h4><p>QUANTUM // 2034</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-2.jpg" alt="Milestone" loading="lazy" decoding="async" onerror="this.src='assets/site/home/images/milestone-fallback.jpeg'"></div>
+                    <div class="deck-content"><h4>MILESTONE 16</h4><p>AETHER // 2035</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-3.jpg" alt="Milestone" loading="lazy" decoding="async" onerror="this.src='assets/site/home/images/milestone-fallback.jpeg'"></div>
+                    <div class="deck-content"><h4>MILESTONE 17</h4><p>ZENITH // 2036</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-fallback.jpeg" alt="Milestone" loading="lazy" decoding="async"></div>
+                    <div class="deck-content"><h4>MILESTONE 18</h4><p>PARADIGM // 2037</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-1.jpg" alt="Milestone" loading="lazy" decoding="async" onerror="this.src='assets/site/home/images/milestone-fallback.jpeg'"></div>
+                    <div class="deck-content"><h4>MILESTONE 19</h4><p>INFINITE // 2038</p></div>
+                </div>
+                <div class="deck-card">
+                    <div class="deck-img-wrapper"><img src="assets/site/home/images/milestone-2.jpg" alt="Milestone" loading="lazy" decoding="async" onerror="this.src='assets/site/home/images/milestone-fallback.jpeg'"></div>
+                    <div class="deck-content"><h4>MILESTONE 20</h4><p>ARCHIVE // 2039</p></div>
+                </div>
+
+                <!-- Mathematically perfect golden rope anchored to the container center, unaffected by 3D card scaling! -->
+                <div class="golden-rope" style="position: absolute; width: 200vw; height: 2px; background: #D4AF37; left: 50vw; top: 50vh; transform: translateY(-50%); transform-origin: left center; z-index: -1;"></div>
+            </div> <!-- Closes carousel-container -->
+        </div> <!-- Closes chyk-core -->
+    </section>
+
+
+        <!-- 4. THE INFINITY TUNNEL — THE CANVAS IMAGE SEQUENCE VORTEX -->
+        <section class="tunnel-finale">
+            <!-- THE DESTINATION VIDEO (Behind the canvas for seamless fade) -->
+            <div class="final-experience">
+                <video class="final-hover-vid" muted loop playsinline preload="none">
+                    <source data-src="assets/MAIN HOVER.mp4" type="video/mp4">
+                </video>
+
+            </div>
+
+            <canvas id="tunnel-canvas"></canvas>
+            <div class="distal-light"></div>
+
+            <div class="tunnel-container">
+                <!-- Transition Text: Appears during the blackout -->
+                <div class="tunnel-text-holder text-transition tunnel-step">
+                    <h2 class="journey-text">THE JOURNEY BEGINS</h2>
+                </div>
+
+                <!-- The full mantra, one beat per tunnel phase:
+                     "Introspect daily, detect diligently, negate ruthlessly,
+                      substitute wisely, grow steadily... and be free!" -->
+                <div class="tunnel-text-holder text-1 tunnel-step">
+                    <h2 class="journey-text">INTROSPECT DAILY</h2>
+                </div>
+
+                <div class="tunnel-text-holder text-2 tunnel-step">
+                    <h2 class="journey-text">DETECT DILIGENTLY</h2>
+                </div>
+
+                <div class="tunnel-text-holder text-3 tunnel-step">
+                    <h2 class="journey-text">NEGATE RUTHLESSLY</h2>
+                </div>
+
+                <div class="tunnel-text-holder text-4 tunnel-step">
+                    <h2 class="journey-text">SUBSTITUTE WISELY</h2>
+                </div>
+
+                <div class="tunnel-text-holder text-5 tunnel-step">
+                    <h2 class="journey-text">GROW STEADILY</h2>
+                </div>
+
+                <div class="tunnel-text-holder text-6 tunnel-step">
+                    <h2 class="journey-text">AND BE FREE</h2>
+                </div>
+            </div>
+        </section>
+
+        <!-- MOBILE-ONLY: CHOOSE YOUR PATH (replaces tunnel sequence ≤1024px) -->
+        <section class="m-path" aria-label="Choose your path">
+            <div class="m-path-head">
+                <p class="m-path-eyebrow">The CHYK Way</p>
+                <h2 class="m-path-title">CHOOSE YOUR<br><span class="m-gold">PATH.</span></h2>
+                <p class="m-path-sub">Four pillars of the CHYK journey. Swipe to find where you begin.</p>
+            </div>
+            <div class="m-path-track" id="m-path-track">
+                <a href="talks-and-articles.html" class="m-path-card">
+                    <p class="m-path-num">01 // PATH</p>
+                    <h3>LEARN</h3>
+                    <p>Vedanta study circles, talks from Gurudev, and articles that turn ancient wisdom into a modern compass.</p>
+                    <span class="m-path-cta">Explore Talks →</span>
+                </a>
+                <a href="activities.html" class="m-path-card">
+                    <p class="m-path-num">02 // PATH</p>
+                    <h3>SERVE</h3>
+                    <p>Seva projects, camps, and community drives — put dharma into action where it matters most.</p>
+                    <span class="m-path-cta">See Activities →</span>
+                </a>
+                <a href="art.html" class="m-path-card">
+                    <p class="m-path-num">03 // PATH</p>
+                    <h3>CREATE</h3>
+                    <p>Art, music, theatre, and creative expression — culture as a spiritual practice.</p>
+                    <span class="m-path-cta">Enter the Gallery →</span>
+                </a>
+                <a href="join.html" class="m-path-card">
+                    <p class="m-path-num">04 // PATH</p>
+                    <h3>LEAD</h3>
+                    <p>Coordinate a centre, mentor younger seekers, and carry the Chinmaya legacy forward.</p>
+                    <span class="m-path-cta">Join →</span>
+                </a>
+            </div>
+            <div class="m-path-dots" id="m-path-dots"><i class="active"></i><i></i><i></i><i></i></div>
+            <div class="m-path-quote">
+                <p>"The youth are not useless. They are used less."</p>
+                <span>— Swami Chinmayananda</span>
+            </div>
+        </section>
+
+        </main>
+
+        <!-- INTERACTIVE CARD DETAIL OVERLAY -->
+        <div id="card-detail-overlay" class="hidden-overlay">
+            <div class="overlay-background"></div>
+            <div class="overlay-content">
+                <button id="detail-close-btn">&times;</button>
+                <div class="detail-split">
+                    <div class="detail-left">
+                        <img id="detail-img" src="" alt="Expanded Milestone">
+                    </div>
+                    <div class="detail-right">
+                        <h4 id="detail-subtitle"></h4>
+                        <h2 id="detail-title"></h2>
+                        <div class="detail-divider"></div>
+                        <p id="detail-desc"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- People Preview Section -->
+        <section class="home-people-preview">
+          <div class="home-people-inner">
+            <div class="home-people-eyebrow">The CHYK Community</div>
+            <h2 class="home-people-title">People Behind<br>the <span class="gold-text">Legacy</span></h2>
+            <div class="home-people-cards">
+              <a href="leaders.html" class="home-people-card home-people-card--leaders">
+                <div class="home-people-card-bg"></div>
+                <div class="home-people-card-content">
+                  <span class="home-people-card-eyebrow">Visionaries</span>
+                  <h3 class="home-people-card-title">CHYK Leaders</h3>
+                  <p class="home-people-card-desc">The swamins, acharyas, coordinators, and mentors who carry forward the Chinmaya legacy with purpose and grace.</p>
+                  <span class="home-people-card-cta">Meet the Leaders &rarr;</span>
+                </div>
+              </a>
+              <a href="alumni.html" class="home-people-card home-people-card--alumni">
+                <div class="home-people-card-bg"></div>
+                <div class="home-people-card-content">
+                  <span class="home-people-card-eyebrow">Archive</span>
+                  <h3 class="home-people-card-title">CHYK Alumni</h3>
+                  <p class="home-people-card-desc">Young seekers who carried the flame &mdash; professionals, artists, researchers, and youth leaders shaped by CHYK.</p>
+                  <span class="home-people-card-cta">Explore Alumni &rarr;</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Site Footer -->
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <img src="assets/site/branding/chyk-website-logo.png" alt="CHYK" class="footer-logo">
+                    <p class="footer-tagline">Find Yourself.</p>
+                    <p class="footer-desc">The global youth wing of Chinmaya Mission, empowering young seekers worldwide.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h5>Navigate</h5>
+                        <a href="about.html">About CHYK</a>
+                        <a href="activities.html">Activities</a>
+                        <a href="events.html">Events</a>
+                        <a href="join.html">Join CHYK</a>
+                    </div>
+                    <div class="footer-col">
+                        <h5>Explore</h5>
+                        <a href="content-hub.html">Content Hub</a>
+                        <a href="talks-and-articles.html">Talks & Articles</a>
+                        <a href="magazine.html">Magazine</a>
+                        <a href="art.html">Art</a>
+                    </div>
+                    <div class="footer-col">
+                        <h5>People</h5>
+                        <a href="leaders.html">CHYK Leaders</a>
+                        <a href="alumni.html">CHYK Alumni</a>
+                        <a href="wings.html">Centres</a>
+                    </div>
+                </div>
+                <div class="footer-social-col">
+                    <a href="#" class="footer-social-icon" aria-label="Instagram">IG</a>
+                    <a href="#" class="footer-social-icon" aria-label="YouTube">YT</a>
+                    <a href="#" class="footer-social-icon" aria-label="Facebook">FB</a>
+                    <a href="#" class="footer-social-icon" aria-label="Twitter">X</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 CHYK — Chinmaya Yuva Kendra. All rights reserved.</p>
+                <p>A wing of <a href="https://www.chinmayamission.com" target="_blank" rel="noopener">Chinmaya Mission</a></p>
+            </div>
+        </footer>
+
+        <button id="view-bg-btn" class="magnetic-btn" style="position: fixed; bottom: 30px; right: 30px; z-index: 999999; background: rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.4); color: #fff; padding: 10px 20px; border-radius: 30px; cursor: pointer; backdrop-filter: blur(10px); font-family: 'Syne', sans-serif; font-size: 0.8rem; letter-spacing: 2px; font-weight: 700;">VIEW BG</button>
+        <script src="data/homepage.js" defer></script>
+        <script src="js/home.js" defer></script>
+        <script src="js/nav.js" defer></script>
+        <script>
+        /* Mobile-only: Choose Your Path interactions (≤1024px) */
+        (function () {
+            if (window.innerWidth > 1024) return;
+            var pathSection = document.querySelector('.m-path');
+            var track = document.getElementById('m-path-track');
+            var dots = document.querySelectorAll('#m-path-dots i');
+            if (!pathSection || !track) return;
+
+            /* Reveal cards when section enters viewport */
+            if ('IntersectionObserver' in window) {
+                var io = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (e) {
+                        if (e.isIntersecting) {
+                            pathSection.classList.add('in-view');
+                            io.disconnect();
+                        }
+                    });
+                }, { threshold: 0.15 });
+                io.observe(pathSection);
+            } else {
+                pathSection.classList.add('in-view');
+            }
+
+            /* Active dot follows scroll position (passive listener) */
+            var ticking = false;
+            track.addEventListener('scroll', function () {
+                if (ticking) return;
+                ticking = true;
+                requestAnimationFrame(function () {
+                    var cards = track.children;
+                    var mid = track.scrollLeft + track.clientWidth / 2;
+                    var idx = 0;
+                    for (var i = 0; i < cards.length; i++) {
+                        var c = cards[i];
+                        if (mid >= c.offsetLeft && mid < c.offsetLeft + c.offsetWidth) { idx = i; break; }
+                    }
+                    dots.forEach(function (d, i) { d.classList.toggle('active', i === idx); });
+                    ticking = false;
+                });
+            }, { passive: true });
+
+            /* Mobile hero video: explicitly kick playback (iOS low-power safety) */
+            var mobileHeroVideos = document.querySelectorAll('.m-hero-vid');
+            if (mobileHeroVideos.length) {
+                var mv = mobileHeroVideos[0];
+                var standbyVideo = mobileHeroVideos[1];
+                var activeVideo = mv;
+                var switchingVideo = false;
+                var crossfadeLead = 0.28;
+
+                mobileHeroVideos.forEach(function (video) {
+                    video.muted = true;
+                    video.defaultMuted = true;
+                    video.preload = video === activeVideo ? 'auto' : 'none';
+                });
+
+                function switchMobileHeroVideo() {
+                    if (!standbyVideo || switchingVideo) return;
+                    switchingVideo = true;
+
+                    try { standbyVideo.currentTime = 0.001; } catch (e) {}
+                    var replay = standbyVideo.play();
+
+                    function revealStandbyVideo() {
+                        standbyVideo.classList.add('is-active');
+                        activeVideo.classList.remove('is-active');
+
+                        window.setTimeout(function () {
+                            activeVideo.pause();
+                            try { activeVideo.currentTime = 0.001; } catch (e) {}
+                            var previousVideo = activeVideo;
+                            activeVideo = standbyVideo;
+                            standbyVideo = previousVideo;
+                            switchingVideo = false;
+                        }, 220);
+                    }
+
+                    if (replay && replay.then) {
+                        replay.then(function () {
+                            requestAnimationFrame(revealStandbyVideo);
+                        }).catch(function () {
+                            switchingVideo = false;
+                            activeVideo.loop = true;
+                        });
+                    } else {
+                        requestAnimationFrame(revealStandbyVideo);
+                    }
+                }
+
+                /* timeupdate fires ~4x/s — enough to catch the crossfade
+                   window without a perpetual rAF loop draining the battery */
+                function onHeroTimeUpdate(e) {
+                    var v = e.target;
+                    if (v !== activeVideo || switchingVideo) return;
+                    if (isFinite(v.duration) && v.duration > crossfadeLead &&
+                        v.currentTime >= v.duration - crossfadeLead) {
+                        switchMobileHeroVideo();
+                    }
+                }
+                mobileHeroVideos.forEach(function (video) {
+                    video.addEventListener('timeupdate', onHeroTimeUpdate);
+                    video.addEventListener('ended', switchMobileHeroVideo);
+                });
+
+                var p = activeVideo.play();
+                if (p && p.catch) p.catch(function () { /* poster fallback shows */ });
+            }
+
+            /* ── THE JOURNEY DECK ──
+               Stack mode (swipe-to-throw) when Pointer Events exist;
+               otherwise the CSS scroll-snap row stays as the fallback. */
+            var deck = document.getElementById('m-deck');
+            var deckCount = document.getElementById('m-deck-count');
+            var deckTotal = document.getElementById('m-deck-total');
+
+            if (deck && deckCount && deckTotal) {
+                deckTotal.textContent = String(deck.children.length).padStart(2, '0');
+            }
+
+            if (deck && window.PointerEvent &&
+                !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+
+                deck.classList.add('m-deck--stack');
+                var order = Array.prototype.slice.call(deck.children);
+                var totalCards = order.length;
+                var seen = 0;
+
+                function layoutDeck() {
+                    for (var i = 0; i < order.length; i++) {
+                        var c = order[i];
+                        c.classList.remove('pos-0', 'pos-1', 'pos-2', 'pos-3', 'dragging', 'flying');
+                        c.classList.add('pos-' + Math.min(i, 3));
+                        c.style.zIndex = totalCards - i;
+                    }
+                    if (deckCount) deckCount.textContent = String((seen % totalCards) + 1).padStart(2, '0');
+                }
+                layoutDeck();
+
+                var dragCard = null, startX = 0, startY = 0, lastDx = 0, throwing = false;
+
+                deck.addEventListener('pointerdown', function (e) {
+                    if (throwing) return;
+                    dragCard = order[0];
+                    if (!dragCard) return;
+                    deck.classList.remove('idle');
+                    startX = e.clientX; startY = e.clientY; lastDx = 0;
+                    dragCard.classList.add('dragging');
+                    if (deck.setPointerCapture) {
+                        try { deck.setPointerCapture(e.pointerId); } catch (err) {}
+                    }
+                }, { passive: true });
+
+                deck.addEventListener('pointermove', function (e) {
+                    if (!dragCard) return;
+                    var dx = e.clientX - startX;
+                    var dy = e.clientY - startY;
+                    /* Vertical intent → release the card, let the page scroll */
+                    if (Math.abs(dy) > 60 && Math.abs(dy) > Math.abs(dx) * 1.6) {
+                        springBack();
+                        return;
+                    }
+                    lastDx = dx;
+                    dragCard.style.setProperty('--drag',
+                        'translate(' + dx + 'px,' + (dy * 0.35) + 'px) rotate(' + (dx * 0.07) + 'deg)');
+                }, { passive: true });
+
+                function springBack() {
+                    if (!dragCard) return;
+                    dragCard.classList.remove('dragging');
+                    dragCard.style.removeProperty('--drag');
+                    dragCard = null;
+                }
+
+                function releaseCard() {
+                    if (!dragCard) return;
+                    var dx = lastDx;
+                    if (Math.abs(dx) > 70) {
+                        var dir = dx > 0 ? 1 : -1;
+                        var card = dragCard;
+                        dragCard = null;
+                        throwing = true;
+                        card.classList.remove('dragging');
+                        card.classList.add('flying');
+                        card.style.setProperty('--drag',
+                            'translate(' + (dir * 110) + 'vw, -40px) rotate(' + (dir * 26) + 'deg)');
+                        window.setTimeout(function () {
+                            card.classList.remove('flying');
+                            card.style.removeProperty('--drag');
+                            order.push(order.shift());
+                            seen++;
+                            layoutDeck();
+                            throwing = false;
+                        }, 420);
+                    } else {
+                        springBack();
+                    }
+                }
+
+                deck.addEventListener('pointerup', releaseCard, { passive: true });
+                deck.addEventListener('pointercancel', function () { springBack(); }, { passive: true });
+
+                /* Arrow buttons: programmatically throw the top card */
+                function throwCard(dir) {
+                    if (throwing || !order[0]) return;
+                    var card = order[0];
+                    throwing = true;
+                    card.classList.add('flying');
+                    card.style.setProperty('--drag',
+                        'translate(' + (dir * 110) + 'vw, -40px) rotate(' + (dir * 26) + 'deg)');
+                    window.setTimeout(function () {
+                        card.classList.remove('flying');
+                        card.style.removeProperty('--drag');
+                        order.push(order.shift());
+                        seen++;
+                        layoutDeck();
+                        throwing = false;
+                    }, 420);
+                }
+                var nextBtn = document.getElementById('m-deck-next');
+                var prevBtn = document.getElementById('m-deck-prev');
+                if (nextBtn) nextBtn.addEventListener('click', function () { throwCard(1); });
+                if (prevBtn) prevBtn.addEventListener('click', function () { throwCard(-1); });
+
+            } else if (deck && deckCount) {
+                /* Fallback: counter follows the nearest scroll-snap card */
+                var deckTicking = false;
+                deck.addEventListener('scroll', function () {
+                    if (deckTicking) return;
+                    deckTicking = true;
+                    requestAnimationFrame(function () {
+                        var cards = deck.children;
+                        var center = deck.scrollLeft + deck.clientWidth / 2;
+                        var nearest = 0, distance = Infinity;
+                        for (var i = 0; i < cards.length; i++) {
+                            var cardCenter = cards[i].offsetLeft + cards[i].offsetWidth / 2;
+                            var d = Math.abs(center - cardCenter);
+                            if (d < distance) { distance = d; nearest = i; }
+                        }
+                        deckCount.textContent = String(nearest + 1).padStart(2, '0');
+                        deckTicking = false;
+                    });
+                }, { passive: true });
+            }
+        })();
+        </script>
+    <script src="js/mobile-fun.js" defer></script>
+</body>
+
+</html>
+
+
