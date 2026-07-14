@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHYK | Articles & Essays</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;700&family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css?v=2">
+  <link rel="stylesheet" href="css/pages.css?v=6">
+  <link rel="stylesheet" href="css/mobile-fix.css?v=6">
+  <link rel="stylesheet" href="css/desktop-extra.css">
+  <link rel="stylesheet" href="css/premium-upgrade.css?v=6">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js" defer></script>
+</head>
+<body>
+        <!-- Persistent Huge CHYK Logo -->
+        <div class="persistent-chyk-logo" style="position: fixed; top: -15px; left: 40px; z-index: 999999; opacity: 1; pointer-events: none;">
+            <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK Logo" style="height: 140px; object-fit: contain; filter: brightness(0) invert(1);">
+        </div>
+
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div class="page-transition-overlay"></div>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-top">
+      <nav class="mobile-nav-links">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="about.html" class="mobile-nav-link">About</a>
+        <a href="activities.html" class="mobile-nav-link">Activities</a>
+        <a href="events.html" class="mobile-nav-link">Events</a>
+        <a href="content-hub.html" class="mobile-nav-link">Content Hub</a>
+        <a href="talks-and-articles.html" class="mobile-nav-link">Talks</a>
+        <a href="articles.html" class="mobile-nav-link">Articles</a>
+        <a href="magazine.html" class="mobile-nav-link">Publications</a>
+        <a href="chinmaya-udghosh.html" class="mobile-nav-link">Chinmaya Udghosh</a>
+        <a href="art.html" class="mobile-nav-link">Art</a>
+        <a href="social.html" class="mobile-nav-link">Social</a>
+        <a href="wings.html" class="mobile-nav-link">Centres</a>
+        </nav>
+      <a href="join.html" class="mobile-cta">Join CHYK →</a>
+    </div>
+    <p class="mobile-menu-footer">CHYK — Chinmaya Yuva Kendra © 2026</p>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo">
+        <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK" class="logo-img">
+        <span class="logo-text">CHYK</span>
+      </a>
+      <nav class="desktop-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="activities.html" class="nav-link">Activities</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="content-hub.html" class="nav-link">Content Hub</a>
+        <div class="nav-more-wrapper">
+          <button class="nav-more-trigger nav-link">Publications <span class="nav-arrow">&#8595;</span></button>
+          <div class="nav-dropdown">
+            <a href="chinmaya-udghosh.html">Chinmaya Udghosh</a>
+            <a href="magazine.html">Magazine</a>
+          </div>
+        </div>
+        <div class="nav-more-wrapper">
+          <button class="nav-more-trigger nav-link">More <span class="nav-arrow">↓</span></button>
+          <div class="nav-dropdown">
+            <a href="talks-and-articles.html">Talks & Discourses</a>
+            <a href="articles.html">Articles & Essays</a>
+            <a href="art.html">Art</a>
+            <a href="social.html">Social</a>
+            <a href="wings.html">Centres</a>
+          </div>
+        </div>
+        <a href="join.html" class="nav-link nav-cta magnetic-btn">Join CHYK</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-wrapper">
+
+    <!-- Hero -->
+    <section class="page-hero">
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <p class="page-hero-eyebrow"><span class="eyebrow-dot"></span> Written Wisdom</p>
+        <h1 class="page-hero-title">Articles &<br><span class="text-gold">Essays</span></h1>
+        <p class="page-hero-subtitle">Curated readings, essays, and selected writings by young seekers and from foundational publications.</p>
+      </div>
+      <div class="page-hero-big-text">READ</div>
+    </section>
+
+    <!-- Articles Section -->
+    <section class="section">
+      <div class="container">
+
+        <!-- Articles Controls -->
+        <div class="talks-controls">
+          <div class="filter-tabs" id="articles-cat-filter">
+            <button class="filter-tab active" data-filter="all">All</button>
+            <button class="filter-tab" data-filter="youth-essays">Youth Essays</button>
+            <button class="filter-tab" data-filter="chinmaya-mission">Chinmaya Mission</button>
+            <button class="filter-tab" data-filter="publications">Publications</button>
+          </div>
+          <div class="search-bar" style="max-width:240px; border-radius:100px; padding:0.4rem 1rem;">
+            <span class="search-icon" style="font-size:0.9rem;">⌕</span>
+            <input type="text" class="search-input" id="articles-search" placeholder="Search articles...">
+          </div>
+        </div>
+
+        <div class="articles-grid" id="articles-grid">
+          <!-- Populated by JS -->
+        </div>
+        <div class="no-results" id="articles-no-results">
+          <div class="empty-state"><div class="empty-state-icon">📝</div><p>No articles found.</p></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contribute CTA -->
+    <section class="section-sm" style="background:#000; border-top:1px solid rgba(255,255,255,0.05);">
+      <div class="container">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:center;">
+          <div class="gsap-reveal-left">
+            <p class="section-eyebrow"><span class="eyebrow-dot"></span> Write for CHYK</p>
+            <h2 class="section-title" style="font-size:clamp(1.75rem,3.5vw,2.75rem);">Share Your <span class="text-gold">Voice</span></h2>
+            <p style="font-size:0.9rem; color:rgba(255,255,255,0.4); line-height:1.7; margin-top:1rem;">Have a reflection, lived experience, or essay on Vedanta? CHYK welcomes thoughtful contributions from young seekers for the Content Hub.</p>
+          </div>
+          <div class="gsap-reveal-right" style="display:flex; flex-direction:column; gap:1rem;">
+            <div style="padding:1.25rem; border:1px solid rgba(255,255,255,0.07); border-radius:16px; background:rgba(255,255,255,0.02);">
+              <p style="font-size:0.7rem; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--gold); margin-bottom:0.4rem;">What We Accept</p>
+              <ul style="list-style:none; font-size:0.85rem; color:rgba(255,255,255,0.4); line-height:2;">
+                <li>✦ Reflections on Vedanta and self-knowledge</li>
+                <li>✦ Camp and yatra diaries</li>
+                <li>✦ Book and lecture reviews</li>
+                <li>✦ Essays on culture, values, and youth</li>
+                <li>✦ Short creative writing (fiction/poetry)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/about/chyk-emblem.webp" alt="CHYK Emblem" class="footer-emblem">
+        <p class="footer-tagline">Find Yourself.</p>
+        <address class="footer-address">
+          <strong style="color:rgba(255,255,255,.7);font-style:normal;">All India Chinmaya Yuva Kendra (AICHYK)</strong><br>
+          Chinmaya Shivam, Flat #304, 3rd Floor, Shiv Shaila Apartments, Next to Konark Empress, Inside Geeta Theatre Compound, Worli Naka, Dr. E Moses Road, Mumbai - 400018, Maharashtra, India.<br>
+          <a href="mailto:info@chinmayayuvakendra.com">info@chinmayayuvakendra.com</a> &middot; <a href="tel:+917667715050">7667715050</a>
+        </address>
+        <div class="footer-social-row">
+          <a href="https://www.youtube.com/@chykindia" class="footer-social-icon" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.8-.5-5.6a2.9 2.9 0 0 0-2-2C18.7 4 12 4 12 4s-6.7 0-8.5.4a2.9 2.9 0 0 0-2 2C1 8.2 1 12 1 12s0 3.8.5 5.6a2.9 2.9 0 0 0 2 2C5.3 20 12 20 12 20s6.7 0 8.5-.4a2.9 2.9 0 0 0 2-2C23 15.8 23 12 23 12zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z"/></svg></a>
+          <a href="https://www.facebook.com/chykIndia/" class="footer-social-icon" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="https://www.instagram.com/chykindia/" class="footer-social-icon" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://x.com/chykindia" class="footer-social-icon" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.4 7.3L22 22h-6.2l-4.8-6.3L5.4 22H2.6l6.9-7.9L2 2h6.3l4.4 5.8L18.2 2zm-1.1 18h1.7L7 3.8H5.2L17.1 20z"/></svg></a>
+          <a href="https://linktr.ee/chykindia" class="footer-social-icon" target="_blank" rel="noopener" aria-label="Linktree — all CHYK links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Navigate</h5>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="activities.html">Activities</a>
+          <a href="events.html">Events</a>
+          <a href="content-hub.html">Content Hub</a>
+          <a href="join.html">Join CHYK</a>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="talks-and-articles.html">Talks &amp; Discourses</a>
+          <a href="articles.html">Articles &amp; Essays</a>
+          <a href="chinmaya-udghosh.html">Chinmaya Udghosh</a>
+          <a href="art.html">Art &amp; Culture</a>
+          <a href="social.html">Social Media</a>
+        </div>
+        <div class="footer-col">
+          <h5>Community</h5>
+          <a href="wings.html">Centres</a>
+          <a href="leaders.html">Leaders</a>
+          <a href="alumni.html">Alumni</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="https://www.chinmayamission.com" target="_blank" rel="noopener">Chinmaya Mission</a>
+        </div>
+        <div class="footer-col">
+          <h5>Related Links</h5>
+          <a href="https://www.chinmayayuvakendra.com/" target="_blank" rel="noopener">CHYK &ndash; Yuva Kendra</a>
+          <a href="https://archives.chinmayamission.com/" target="_blank" rel="noopener">Chinmaya Archives</a>
+          <a href="https://www.upanishadganga.com/" target="_blank" rel="noopener">Upanishad Ganga</a>
+          <a href="https://vibhooti.chinmayamission.com/" target="_blank" rel="noopener">Chinmaya Vibhooti</a>
+          <a href="https://sidhbari.chinmayamission.com/" target="_blank" rel="noopener">Sandeepany Himalayas</a>
+          <a href="https://chinfo.org/" target="_blank" rel="noopener">Chinmaya International Foundation</a>
+          <a href="https://www.cirschool.org/" target="_blank" rel="noopener">Chinmaya International Residential School</a>
+          <a href="https://www.cvv.ac.in/" target="_blank" rel="noopener">Chinmaya Vishwa Vidyapeeth</a>
+          <a href="https://cordindia.in/" target="_blank" rel="noopener">Chinmaya Organisation for Rural Development</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CHYK &mdash; All India Chinmaya Yuva Kendra. All rights reserved.</p>
+      <p>A wing of <a href="https://www.chinmayamission.com" target="_blank" rel="noopener">Chinmaya Mission</a></p>
+    </div>
+  </footer>
+
+  <script src="data/articles.js" defer></script>
+  <script src="js/base.js" defer></script>
+  <script src="js/talks.js" defer></script>
+  <script src="js/mobile-fun.js" defer></script>
+</body>
+</html>

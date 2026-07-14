@@ -7,11 +7,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;700&family=Anton&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/pages.css?v=2">
+  <link rel="stylesheet" href="css/base.css?v=2">
+  <link rel="stylesheet" href="css/pages.css?v=6">
   <link rel="stylesheet" href="css/mobile-fix.css?v=6">
   <link rel="stylesheet" href="css/desktop-extra.css">
-  <link rel="stylesheet" href="css/premium-upgrade.css?v=4">
+  <link rel="stylesheet" href="css/premium-upgrade.css?v=6">
   <link rel="stylesheet" href="css/leaders-experience.css?v=14">
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
@@ -43,7 +43,7 @@
       <nav class="mobile-nav-links"></nav>
       <a href="join.html" class="mobile-cta">Join CHYK &rarr;</a>
     </div>
-    <p class="mobile-menu-footer">CHYK &mdash; Chinmaya Yuva Kendra &copy; 2024</p>
+    <p class="mobile-menu-footer">CHYK — Chinmaya Yuva Kendra © 2026</p>
   </div>
 
   <header class="site-header leaders-header" id="site-header" style="opacity:0;visibility:hidden;">
@@ -60,62 +60,34 @@
 
   <main class="page-wrapper leaders-wrapper" style="opacity:0;visibility:hidden;" id="leaders-main">
 
-    <!-- ════ SECTION 1 · HERO ════ -->
-    <section class="leaders-hero lx-hero">
+    <!-- HERO -->
+    <section class="lx-hero" aria-label="CHYK Leaders">
       <div class="lx-hero-crowd" aria-hidden="true"></div>
-      <div class="leaders-hero-noise"></div>
-      <div class="lx-hero-ghost" aria-hidden="true">LINEAGE</div>
-      <div class="lx-hero-rail">Est. 1975 &middot; The Lineage</div>
+      <div class="lx-hero-ghost" aria-hidden="true">LEADERS</div>
+      <p class="lx-hero-rail" aria-hidden="true">Chinmaya Yuva Kendra</p>
       <div class="lx-hero-inner">
-        <p class="lx-hero-eyebrow">Chinmaya Yuva Kendra</p>
+        <p class="lx-hero-eyebrow">The Guiding Lights</p>
         <h1 class="lx-hero-title">
-          <span class="lx-line"><span>Leaders of</span></span>
-          <span class="lx-line lx-line-name"><span><em>Chinmaya Yuva Kendra</em></span></span>
+          <span class="lx-line"><span>The Lineage</span></span>
+          <span class="lx-line lx-line-name"><span>Behind <em>CHYK.</em></span></span>
         </h1>
-        <p class="lx-hero-sub">An unbroken lineage of vision and devotion &mdash; from a Himalayan master to the guiding lights of today.</p>
+        <p class="lx-hero-sub">From the silent heights of the Himalayas to a worldwide youth movement &mdash; the masters whose vision, fire, and grace continue to guide every CHYKster.</p>
       </div>
-      <div class="lx-scrollcue"><span></span>Enter the lineage</div>
+      <div class="lx-scrollcue" aria-hidden="true"><span></span>Scroll</div>
     </section>
 
-    <!-- ════ SECTION 2 · LINEAGE JOURNEY ════ -->
-    <section class="lx-lineage" id="lx-lineage">
-      <div class="lx-shead lx-fade">
-        <p class="lx-shead-eyebrow">The Unbroken Thread</p>
-        <h2 class="lx-shead-title">A <em>Living</em> Lineage</h2>
-        <p class="lx-shead-lead">Three generations of realised masters, each passing the flame of Vedanta forward &mdash; the spiritual current from which CHYK was born.</p>
+    <!-- LINEAGE JOURNEY -->
+    <section class="lx-lineage" id="lineage" aria-label="Lineage Journey">
+      <div class="lx-shead">
+        <p class="lx-shead-eyebrow">Lineage Journey</p>
+        <h2 class="lx-shead-title">One Flame,<br>Passed <em>Hand to Hand.</em></h2>
+        <p class="lx-shead-lead">One unbroken current of Vedanta, passed hand to hand &mdash; from the Jewel of the Himalayas to the acharyas guiding All India CHYK today.</p>
       </div>
       <div class="lx-chapters" id="lx-lineage-chapters">
-        <div class="lx-thread" aria-hidden="true"><span class="lx-thread-fill"></span></div>
+        <div class="lx-thread" aria-hidden="true"><div class="lx-thread-fill"></div></div>
+        <!-- Chapters populated by js/leaders.js from data/leadersData.js -->
       </div>
     </section>
-
-    <!-- ════ SECTION 3 · CURRENT LEADERSHIP ════ -->
-    <section class="lx-current" id="lx-current">
-      <div class="lx-current-grid">
-        <div class="lx-current-intro lx-fade">
-          <p class="lx-shead-eyebrow">Today</p>
-          <h2 class="lx-shead-title">Carrying It <em>Forward</em></h2>
-          <p class="lx-shead-lead">The acharyas guiding Chinmaya Yuva Kendra today &mdash; translating timeless wisdom into a living movement for the youth of a nation.</p>
-          <blockquote class="lx-current-quote">"The youth are not useless &mdash; they are used less."<span>Swami Chinmayananda</span></blockquote>
-        </div>
-        <div class="lx-current-cards lx-fade" id="lx-current-cards"></div>
-      </div>
-    </section>
-
-    <!-- ════ SECTION 4 · STATE COORDINATORS ════ -->
-    <section class="lx-network" id="lx-network">
-      <div class="lx-network-head lx-fade">
-        <div>
-          <p class="lx-shead-eyebrow">The Network</p>
-          <h2 class="lx-shead-title">State <em>Coordinators</em></h2>
-          <p class="lx-shead-lead">Regional leadership carrying CHYK forward across India, state by state.</p>
-        </div>
-      </div>
-      <div style="padding: 4rem 2rem; text-align: center;">
-        <p style="font-family: 'Syne', sans-serif; font-size: clamp(1.1rem, 2vw, 1.4rem); color: rgba(255,255,255,0.45); letter-spacing: 0.05em;">Details Coming Soon</p>
-      </div>
-    </section>
-
 
   </main>
 
@@ -148,48 +120,70 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK" class="footer-logo" style="height:44px;object-fit:contain;">
+        <img src="assets/about/chyk-emblem.webp" alt="CHYK Emblem" class="footer-emblem">
         <p class="footer-tagline">Find Yourself.</p>
-        <p class="footer-desc">The global youth wing of Chinmaya Mission, empowering young seekers worldwide.</p>
+        <address class="footer-address">
+          <strong style="color:rgba(255,255,255,.7);font-style:normal;">All India Chinmaya Yuva Kendra (AICHYK)</strong><br>
+          Chinmaya Shivam, Flat #304, 3rd Floor, Shiv Shaila Apartments, Next to Konark Empress, Inside Geeta Theatre Compound, Worli Naka, Dr. E Moses Road, Mumbai - 400018, Maharashtra, India.<br>
+          <a href="mailto:info@chinmayayuvakendra.com">info@chinmayayuvakendra.com</a> &middot; <a href="tel:+917667715050">7667715050</a>
+        </address>
+        <div class="footer-social-row">
+          <a href="https://www.youtube.com/@chykindia" class="footer-social-icon" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.8-.5-5.6a2.9 2.9 0 0 0-2-2C18.7 4 12 4 12 4s-6.7 0-8.5.4a2.9 2.9 0 0 0-2 2C1 8.2 1 12 1 12s0 3.8.5 5.6a2.9 2.9 0 0 0 2 2C5.3 20 12 20 12 20s6.7 0 8.5-.4a2.9 2.9 0 0 0 2-2C23 15.8 23 12 23 12zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z"/></svg></a>
+          <a href="https://www.facebook.com/chykIndia/" class="footer-social-icon" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="https://www.instagram.com/chykindia/" class="footer-social-icon" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://x.com/chykindia" class="footer-social-icon" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.4 7.3L22 22h-6.2l-4.8-6.3L5.4 22H2.6l6.9-7.9L2 2h6.3l4.4 5.8L18.2 2zm-1.1 18h1.7L7 3.8H5.2L17.1 20z"/></svg></a>
+          <a href="https://linktr.ee/chykindia" class="footer-social-icon" target="_blank" rel="noopener" aria-label="Linktree — all CHYK links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></a>
+        </div>
       </div>
       <div class="footer-links">
         <div class="footer-col">
           <h5>Navigate</h5>
-          <a href="about.html">About CHYK</a>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
           <a href="activities.html">Activities</a>
           <a href="events.html">Events</a>
+          <a href="content-hub.html">Content Hub</a>
           <a href="join.html">Join CHYK</a>
         </div>
         <div class="footer-col">
-          <h5>People</h5>
-          <a href="leaders.html">CHYK Leaders</a>
-          <a href="alumni.html">CHYK Alumni</a>
-          <a href="wings.html">Centres</a>
+          <h5>Explore</h5>
+          <a href="talks-and-articles.html">Talks &amp; Discourses</a>
+          <a href="articles.html">Articles &amp; Essays</a>
+          <a href="chinmaya-udghosh.html">Chinmaya Udghosh</a>
+          <a href="art.html">Art &amp; Culture</a>
+          <a href="social.html">Social Media</a>
         </div>
         <div class="footer-col">
-          <h5>Connect</h5>
-          <a href="social.html">Social Media</a>
-          <a href="content-hub.html">Content Hub</a>
-          <a href="magazine.html">Magazine</a>
+          <h5>Community</h5>
+          <a href="wings.html">Centres</a>
+          <a href="leaders.html">Leaders</a>
+          <a href="alumni.html">Alumni</a>
+          <a href="contact.html">Contact Us</a>
           <a href="https://www.chinmayamission.com" target="_blank" rel="noopener">Chinmaya Mission</a>
         </div>
-      </div>
-      <div class="footer-social-col">
-        <a href="#" class="footer-social-icon" aria-label="Instagram">IG</a>
-        <a href="#" class="footer-social-icon" aria-label="YouTube">YT</a>
-        <a href="#" class="footer-social-icon" aria-label="Facebook">FB</a>
-        <a href="#" class="footer-social-icon" aria-label="Twitter">X</a>
+        <div class="footer-col">
+          <h5>Related Links</h5>
+          <a href="https://www.chinmayayuvakendra.com/" target="_blank" rel="noopener">CHYK &ndash; Yuva Kendra</a>
+          <a href="https://archives.chinmayamission.com/" target="_blank" rel="noopener">Chinmaya Archives</a>
+          <a href="https://www.upanishadganga.com/" target="_blank" rel="noopener">Upanishad Ganga</a>
+          <a href="https://vibhooti.chinmayamission.com/" target="_blank" rel="noopener">Chinmaya Vibhooti</a>
+          <a href="https://sidhbari.chinmayamission.com/" target="_blank" rel="noopener">Sandeepany Himalayas</a>
+          <a href="https://chinfo.org/" target="_blank" rel="noopener">Chinmaya International Foundation</a>
+          <a href="https://www.cirschool.org/" target="_blank" rel="noopener">Chinmaya International Residential School</a>
+          <a href="https://www.cvv.ac.in/" target="_blank" rel="noopener">Chinmaya Vishwa Vidyapeeth</a>
+          <a href="https://cordindia.in/" target="_blank" rel="noopener">Chinmaya Organisation for Rural Development</a>
+        </div>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2024 CHYK &mdash; Chinmaya Yuva Kendra. All rights reserved.</p>
+      <p>&copy; 2026 CHYK &mdash; All India Chinmaya Yuva Kendra. All rights reserved.</p>
       <p>A wing of <a href="https://www.chinmayamission.com" target="_blank" rel="noopener">Chinmaya Mission</a></p>
     </div>
   </footer>
 
   <script src="js/base.js" defer></script>
-  <script src="data/leadersData.js?v=14" defer></script>
-  <script src="js/leaders.js?v=14" defer></script>
+  <script src="data/leadersData.js?v=16" defer></script>
+  <script src="js/leaders.js?v=16" defer></script>
     <script src="js/mobile-fun.js" defer></script>
 </body>
 </html>

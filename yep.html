@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHYK | Youth Empowerment Programme (YEP)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;700&family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css?v=2">
+  <link rel="stylesheet" href="css/pages.css?v=6">
+  <link rel="stylesheet" href="css/mobile-fix.css?v=6">
+  <link rel="stylesheet" href="css/desktop-extra.css">
+  <link rel="stylesheet" href="css/premium-upgrade.css?v=6">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js" defer></script>
+</head>
+<body>
+        <div class="persistent-chyk-logo" style="position: fixed; top: -15px; left: 40px; z-index: 999999; opacity: 1; pointer-events: none;">
+            <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK Logo" style="height: 140px; object-fit: contain; filter: brightness(0) invert(1);">
+        </div>
+
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div class="page-transition-overlay"></div>
+
+  <!-- Lightbox for the Life at YEP gallery -->
+  <div class="lightbox-overlay" id="lightbox">
+    <button class="lightbox-close" onclick="CHYK.closeLightbox()" aria-label="Close">&times;</button>
+    <div class="lightbox-inner">
+      <img class="lightbox-img" id="lightbox-img" src="" alt="">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-top">
+      <nav class="mobile-nav-links"></nav>
+      <a href="join.html" class="mobile-cta">Join CHYK &rarr;</a>
+    </div>
+    <p class="mobile-menu-footer">CHYK — Chinmaya Yuva Kendra © 2026</p>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo">
+        <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK" class="logo-img">
+        <span class="logo-text">CHYK</span>
+      </a>
+      <nav class="desktop-nav"></nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-wrapper">
+
+    <!-- Hero -->
+    <section class="page-hero">
+      <img src="assets/activities/national-chyk-camps.jpg" alt="" class="page-hero-bg" loading="eager">
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <p class="page-hero-eyebrow"><span class="eyebrow-dot"></span> Special Programmes</p>
+        <h1 class="page-hero-title">Youth<br><span class="text-gold">Empowerment</span></h1>
+        <p class="page-hero-subtitle">A value-based leadership programme by All India Chinmaya Yuva Kendra — a year that turns young graduates into Yuvaveers rooted in Vedanta, culture, and selfless service. Learn. Serve. Grow.</p>
+        <div class="flex gap-sm mt-md">
+          <a href="https://www.chinmayamissionmumbai.com/chyk/reports/3992/youth-empowerment-programme-(yep)" class="btn btn-primary magnetic-btn" target="_blank" rel="noopener">Explore YEP ↗</a>
+          <a href="#yep-voices" class="btn btn-outline">Yuvaveer Voices</a>
+        </div>
+      </div>
+      <div class="page-hero-big-text">YEP</div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="yep-marquee" aria-hidden="true">
+      <div class="yep-marquee-track">
+        <span>Learn <b>·</b> Serve <b>·</b> Grow <b>·</b> Learn <b>·</b> Serve <b>·</b> Grow <b>·</b> Learn <b>·</b> Serve <b>·</b> Grow <b>·</b> </span>
+        <span>Learn <b>·</b> Serve <b>·</b> Grow <b>·</b> Learn <b>·</b> Serve <b>·</b> Grow <b>·</b> Learn <b>·</b> Serve <b>·</b> Grow <b>·</b> </span>
+      </div>
+    </div>
+
+    <!-- What is YEP -->
+    <section class="section" id="about-yep">
+      <div class="container">
+        <div class="about-intro">
+          <div class="about-body gsap-reveal-left">
+            <p class="section-eyebrow"><span class="eyebrow-dot"></span> What is YEP</p>
+            <h2 class="section-title" style="margin-bottom:1.5rem;">A Year That<br><span class="text-gold">Shapes a Lifetime.</span></h2>
+            <div class="gold-line"></div>
+            <p>The Youth Empowerment Programme (YEP) is a value-based leadership programme conducted by All India Chinmaya Yuva Kendra at Chinmaya Vibhooti, Kolwan (Maharashtra). It trains selected young graduates from across India and Nepal in Vedantic philosophy, Hindu cultural heritage, personality development, soft skills, leadership, and daily spiritual practice.</p>
+            <p>The journey spans twelve months — an intensive three-month training phase followed by a nine-month service period, where the Yuvaveers carry what they have learned into schools, villages, and communities. The entire course is conducted <strong>free</strong> for the selected graduates.</p>
+            <p style="font-family:var(--font-display);font-weight:700;color:#fff;font-size:1.1rem;">&ldquo;Learn, Serve and Grow.&rdquo; <span style="color:rgba(255,255,255,.4);font-weight:400;font-size:.9rem;">— Swami Mitrananda</span></p>
+          </div>
+          <div class="about-intro-img gsap-reveal-right">
+            <img src="assets/yep/srividhya.webp" alt="A Yuvaveer serving during the Chinmaya Amrit Yatra" loading="lazy">
+            <span class="about-intro-badge">Chinmaya Vibhooti, Kolwan</span>
+          </div>
+        </div>
+
+        <div class="yep-highlights" data-stagger>
+          <div class="yep-highlight"><b>12</b><span>Months — 3 months training + 9 months service</span></div>
+          <div class="yep-highlight"><b>Free</b><span>The entire course is fully sponsored for selected graduates</span></div>
+          <div class="yep-highlight"><b>Vedanta</b><span>Advaita foundations, culture, leadership &amp; sadhana</span></div>
+          <div class="yep-highlight"><b>Seva</b><span>Teaching, camps &amp; community service across Bharat</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Year: Training + Seva -->
+    <section class="section" style="background:#000; border-top:1px solid rgba(255,255,255,0.05);">
+      <div class="container">
+        <div class="section-hrow">
+          <div>
+            <p class="section-eyebrow"><span class="eyebrow-dot"></span> The Year</p>
+            <h2 class="section-title">Two Halves of a <span class="text-gold">Transformation.</span></h2>
+          </div>
+        </div>
+        <div class="yep-year" data-stagger>
+          <div class="yep-year-card">
+            <img src="assets/activities/weekly-chyk-classes.jpg" alt="Yuvaveers in training at Chinmaya Vibhooti" loading="lazy">
+            <div class="yep-year-copy">
+              <span class="yep-year-badge">03 <small>Months</small></span>
+              <h3>Intensive Training</h3>
+              <p>Advaita Vedanta, Indian cultural heritage, personality development, soft skills, leadership, and daily sadhana at Chinmaya Vibhooti, Kolwan.</p>
+            </div>
+          </div>
+          <div class="yep-year-card">
+            <img src="assets/uploads/index/1781764871718-img-20260618-wa0028.webp" alt="Yuvaveers serving communities across Bharat" loading="lazy">
+            <div class="yep-year-copy">
+              <span class="yep-year-badge">09 <small>Months</small></span>
+              <h3>Living Seva</h3>
+              <p>Yuvaveers carry the learning into schools, villages, camps, and the Chinmaya Amrit Yatra — sharing wisdom and serving communities across Bharat.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Life at YEP gallery -->
+    <section class="section">
+      <div class="container">
+        <div class="section-hrow">
+          <div>
+            <p class="section-eyebrow"><span class="eyebrow-dot"></span> Life at YEP</p>
+            <h2 class="section-title">A Year in <span class="text-gold">Motion.</span></h2>
+          </div>
+        </div>
+        <div class="yep-gallery">
+          <img src="assets/uploads/index/1781764629671-img-20260618-wa0054.webp" alt="YEP moment" loading="lazy">
+          <img src="assets/uploads/index/1781765304941-img-20260618-wa0047.webp" alt="YEP moment" loading="lazy">
+          <img src="assets/activities/chyk-treks.jpg" alt="YEP trek" loading="lazy">
+          <img src="assets/uploads/index/1781764806691-img-20260618-wa0004.webp" alt="YEP moment" loading="lazy">
+          <img src="assets/uploads/index/1781765584458-crs08191-jpg.webp" alt="YEP moment" loading="lazy">
+          <img src="assets/activities/cool-camp.jpg" alt="YEP camp" loading="lazy">
+          <img src="assets/uploads/index/1781765234904-img-20260618-wa0015.webp" alt="YEP moment" loading="lazy">
+          <img src="assets/uploads/index/1781765425242-img-20260618-wa0060.webp" alt="YEP moment" loading="lazy">
+          <img src="assets/uploads/index/1781765338322-img-20260618-wa0039.webp" alt="YEP moment" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Yuvaveer Voices -->
+    <section class="section" id="yep-voices" style="background:#000; border-top:1px solid rgba(255,255,255,0.05);">
+      <div class="container">
+        <div class="section-hrow">
+          <div>
+            <p class="section-eyebrow"><span class="eyebrow-dot"></span> Yuvaveer Voices</p>
+            <h2 class="section-title">In Their Own <span class="text-gold">Words.</span></h2>
+          </div>
+        </div>
+        <div class="yep-testi-grid" data-stagger>
+
+          <article class="yep-testi">
+            <p class="yep-testi-quote">The Youth Empowerment Program transformed my life by giving me a purpose rooted in selfless service and Vedanta. It took me to the villages of Mohanpur and the Sundarbans, where teaching children and serving communities became my greatest learning. Contributing to the inauguration of Maa Soundarya Chinmayi Temple in Mohanpur taught me the spirit of dedication, teamwork, and devotion. Every class I conducted and every responsibility I accepted helped me grow in confidence, compassion, and leadership. YEP showed me that true spirituality is not just learned, but lived through action and service. Today, my journey in education, seva, and Sanatan Dharma is the most meaningful gift that YEP has given me.</p>
+            <button class="yep-testi-more" type="button">Read more</button>
+            <div class="yep-testi-person">
+              <img src="assets/yep/priti.webp" alt="Priti" loading="lazy">
+              <div><p class="yep-testi-name">Priti</p><p class="yep-testi-role">Yuvaveer</p></div>
+            </div>
+          </article>
+
+          <article class="yep-testi">
+            <p class="yep-testi-quote">Study and guidance in the training period helped develop a broad understanding of Indic knowledge systems, fundamentals of Advaita Vedanta, and appreciation for prayer and temple worship. Taking sessions in schools equipped me with methods to connect with youth better, to share learnings and experiences useful to them, and helped refine my speaking skills. Being part of the Chinmaya Amrit Yatra pushed me to become more alert and to adapt to a dynamic schedule, moving places almost every day as we travelled all across Bharat. Travelling with the convoy gave me many lessons in working with people of different age groups, personalities, and backgrounds. I am inspired by the work of Swami Chinmayananda and grateful for the experiences from this program. Hari Om.</p>
+            <button class="yep-testi-more" type="button">Read more</button>
+            <div class="yep-testi-person">
+              <img src="assets/yep/sumukh.webp" alt="Sumukh" loading="lazy">
+              <div><p class="yep-testi-name">Sumukh</p><p class="yep-testi-role">Yuvaveer</p></div>
+            </div>
+          </article>
+
+          <article class="yep-testi">
+            <p class="yep-testi-quote">YEP transformed the way I think, lead, and serve. Beyond giving me a deeper understanding of Vedanta, it taught me how to translate timeless wisdom into meaningful action. The programme equipped me with practical leadership, clarity of purpose, and the confidence to create a positive impact through youth initiatives and educational outreach. Looking back, I see YEP not merely as a course, but as a life-shaping journey envisioned by Swamiji and inspired by Gurudev himself. It continues to influence every step of my personal and professional life, and I wholeheartedly recommend it to every sincere seeker who wishes to grow and contribute meaningfully to society.</p>
+            <button class="yep-testi-more" type="button">Read more</button>
+            <div class="yep-testi-person">
+              <img src="assets/yep/raman.webp" alt="Raman" loading="lazy">
+              <div><p class="yep-testi-name">Raman</p><p class="yep-testi-role">Yuvaveer</p></div>
+            </div>
+          </article>
+
+          <article class="yep-testi">
+            <p class="yep-testi-quote">YEP has been a life-changing journey. It has helped me discover my true potential, deepen my understanding of our scriptures and culture, step beyond my comfort zone, build confidence, and conquer my fears. In just one year, this platform offers experiences and learning that could otherwise take over a decade to gain. If I had to sum up YEP in one sentence, I would simply say: &ldquo;It's a once-in-a-lifetime, life-transforming experience.&rdquo;</p>
+            <button class="yep-testi-more" type="button">Read more</button>
+            <div class="yep-testi-person">
+              <img src="assets/yep/srividhya.webp" alt="Srividhya" loading="lazy">
+              <div><p class="yep-testi-name">Srividhya</p><p class="yep-testi-role">Yuvaveer</p></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram promo -->
+    <section class="section" style="background:#000; border-top:1px solid rgba(255,255,255,0.05);">
+      <div class="container">
+        <a class="yep-ig" href="https://www.instagram.com/yepbharat/" target="_blank" rel="noopener">
+          <div class="yep-ig-text">
+            <p class="section-eyebrow"><span class="eyebrow-dot"></span> Follow the Journey</p>
+            <h3>@yepbharat on Instagram</h3>
+            <p>Reels, reflections, and moments from the Yuvaveers as they travel, teach, and serve across Bharat. Follow along and be part of the movement.</p>
+          </div>
+          <span class="btn btn-primary magnetic-btn">Follow @yepbharat ↗</span>
+        </a>
+        <div class="yep-ig-grid">
+          <a href="https://www.instagram.com/yepbharat/" target="_blank" rel="noopener"><img src="assets/yep/srividhya.webp" alt="From @yepbharat" loading="lazy"></a>
+          <a href="https://www.instagram.com/yepbharat/" target="_blank" rel="noopener"><img src="assets/uploads/index/1781765858267-crs08642-jpg.webp" alt="From @yepbharat" loading="lazy"></a>
+          <a href="https://www.instagram.com/yepbharat/" target="_blank" rel="noopener"><img src="assets/yep/sumukh.webp" alt="From @yepbharat" loading="lazy"></a>
+          <a href="https://www.instagram.com/yepbharat/" target="_blank" rel="noopener"><img src="assets/uploads/index/1781765425242-img-20260618-wa0060.webp" alt="From @yepbharat" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section-sm text-center" style="background:#000; border-top:1px solid rgba(255,255,255,0.05);">
+      <div class="container-sm">
+        <h2 class="section-title gsap-reveal" style="font-size:clamp(1.8rem,4vw,3rem);">Ready to Become a <span class="text-gold">Yuvaveer?</span></h2>
+        <p class="gsap-reveal mt-sm" style="color:rgba(255,255,255,0.4); font-size:0.95rem; margin-bottom:1.75rem;">Learn more about the Youth Empowerment Programme and how to apply.</p>
+        <div class="flex flex-center gap-md gsap-reveal">
+          <a href="https://www.chinmayamissionmumbai.com/chyk/reports/3992/youth-empowerment-programme-(yep)" class="btn btn-primary magnetic-btn" target="_blank" rel="noopener">Learn More ↗</a>
+          <a href="join.html" class="btn btn-outline">Join CHYK</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/about/chyk-emblem.webp" alt="CHYK Emblem" class="footer-emblem">
+        <p class="footer-tagline">Find Yourself.</p>
+        <address class="footer-address">
+          <strong style="color:rgba(255,255,255,.7);font-style:normal;">All India Chinmaya Yuva Kendra (AICHYK)</strong><br>
+          Chinmaya Shivam, Flat #304, 3rd Floor, Shiv Shaila Apartments, Next to Konark Empress, Inside Geeta Theatre Compound, Worli Naka, Dr. E Moses Road, Mumbai - 400018, Maharashtra, India.<br>
+          <a href="mailto:info@chinmayayuvakendra.com">info@chinmayayuvakendra.com</a> &middot; <a href="tel:+917667715050">7667715050</a>
+        </address>
+        <div class="footer-social-row">
+          <a href="https://www.youtube.com/@chykindia" class="footer-social-icon" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.8-.5-5.6a2.9 2.9 0 0 0-2-2C18.7 4 12 4 12 4s-6.7 0-8.5.4a2.9 2.9 0 0 0-2 2C1 8.2 1 12 1 12s0 3.8.5 5.6a2.9 2.9 0 0 0 2 2C5.3 20 12 20 12 20s6.7 0 8.5-.4a2.9 2.9 0 0 0 2-2C23 15.8 23 12 23 12zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z"/></svg></a>
+          <a href="https://www.facebook.com/chykIndia/" class="footer-social-icon" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="https://www.instagram.com/chykindia/" class="footer-social-icon" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://x.com/chykindia" class="footer-social-icon" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.4 7.3L22 22h-6.2l-4.8-6.3L5.4 22H2.6l6.9-7.9L2 2h6.3l4.4 5.8L18.2 2zm-1.1 18h1.7L7 3.8H5.2L17.1 20z"/></svg></a>
+          <a href="https://linktr.ee/chykindia" class="footer-social-icon" target="_blank" rel="noopener" aria-label="Linktree — all CHYK links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Navigate</h5>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="activities.html">Activities</a>
+          <a href="events.html">Events</a>
+          <a href="content-hub.html">Content Hub</a>
+          <a href="join.html">Join CHYK</a>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="talks-and-articles.html">Talks &amp; Discourses</a>
+          <a href="articles.html">Articles &amp; Essays</a>
+          <a href="chinmaya-udghosh.html">Chinmaya Udghosh</a>
+          <a href="art.html">Art &amp; Culture</a>
+          <a href="social.html">Social Media</a>
+        </div>
+        <div class="footer-col">
+          <h5>Community</h5>
+          <a href="wings.html">Centres</a>
+          <a href="leaders.html">Leaders</a>
+          <a href="alumni.html">Alumni</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="https://www.chinmayamission.com" target="_blank" rel="noopener">Chinmaya Mission</a>
+        </div>
+        <div class="footer-col">
+          <h5>Related Links</h5>
+          <a href="https://www.chinmayayuvakendra.com/" target="_blank" rel="noopener">CHYK &ndash; Yuva Kendra</a>
+          <a href="https://archives.chinmayamission.com/" target="_blank" rel="noopener">Chinmaya Archives</a>
+          <a href="https://www.upanishadganga.com/" target="_blank" rel="noopener">Upanishad Ganga</a>
+          <a href="https://vibhooti.chinmayamission.com/" target="_blank" rel="noopener">Chinmaya Vibhooti</a>
+          <a href="https://sidhbari.chinmayamission.com/" target="_blank" rel="noopener">Sandeepany Himalayas</a>
+          <a href="https://chinfo.org/" target="_blank" rel="noopener">Chinmaya International Foundation</a>
+          <a href="https://www.cirschool.org/" target="_blank" rel="noopener">Chinmaya International Residential School</a>
+          <a href="https://www.cvv.ac.in/" target="_blank" rel="noopener">Chinmaya Vishwa Vidyapeeth</a>
+          <a href="https://cordindia.in/" target="_blank" rel="noopener">Chinmaya Organisation for Rural Development</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CHYK &mdash; All India Chinmaya Yuva Kendra. All rights reserved.</p>
+      <p>A wing of <a href="https://www.chinmayamission.com" target="_blank" rel="noopener">Chinmaya Mission</a></p>
+    </div>
+  </footer>
+
+  <script src="js/base.js" defer></script>
+  <script src="js/mobile-fun.js" defer></script>
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    /* "Read more" toggles for Yuvaveer testimonials */
+    document.querySelectorAll(".yep-testi-more").forEach(function (btn) {
+      var card = btn.closest(".yep-testi");
+      var quote = card.querySelector(".yep-testi-quote");
+      if (quote.scrollHeight <= quote.clientHeight + 4) { btn.style.display = "none"; return; }
+      btn.addEventListener("click", function () {
+        var open = card.classList.toggle("is-open");
+        btn.textContent = open ? "Read less" : "Read more";
+      });
+    });
+
+    /* Life at YEP gallery — click to open full-size */
+    var gallery = document.querySelector(".yep-gallery");
+    if (gallery) {
+      gallery.addEventListener("click", function (e) {
+        var img = e.target.closest("img");
+        if (!img) return;
+        if (window.CHYK && typeof window.CHYK.openLightbox === "function") {
+          window.CHYK.openLightbox(img.getAttribute("src"), "Life at YEP");
+        } else {
+          window.open(img.getAttribute("src"), "_blank");
+        }
+      });
+    }
+  });
+  </script>
+</body>
+</html>

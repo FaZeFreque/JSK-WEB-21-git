@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHYK | Chinmaya Udghosh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;700&family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css?v=2">
+  <link rel="stylesheet" href="css/pages.css?v=6">
+  <link rel="stylesheet" href="css/mobile-fix.css?v=6">
+  <link rel="stylesheet" href="css/desktop-extra.css">
+  <link rel="stylesheet" href="css/premium-upgrade.css?v=6">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js" defer></script>
+</head>
+<body>
+        <!-- Persistent Huge CHYK Logo -->
+        <div class="persistent-chyk-logo" style="position: fixed; top: -15px; left: 40px; z-index: 999999; opacity: 1; pointer-events: none;">
+            <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK Logo" style="height: 140px; object-fit: contain; filter: brightness(0) invert(1);">
+        </div>
+
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div class="page-transition-overlay"></div>
+
+  <!-- Lightbox (used to view issues, articles & posters full-size) -->
+  <div class="lightbox-overlay" id="lightbox">
+    <button class="lightbox-close" onclick="CHYK.closeLightbox()" aria-label="Close">&times;</button>
+    <div class="lightbox-inner">
+      <img class="lightbox-img" id="lightbox-img" src="" alt="">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-top">
+      <nav class="mobile-nav-links">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="about.html" class="mobile-nav-link">About</a>
+        <a href="activities.html" class="mobile-nav-link">Activities</a>
+        <a href="events.html" class="mobile-nav-link">Events</a>
+        <a href="content-hub.html" class="mobile-nav-link">Content Hub</a>
+        <a href="talks-and-articles.html" class="mobile-nav-link">Talks</a>
+        <a href="articles.html" class="mobile-nav-link">Articles</a>
+        <a href="magazine.html" class="mobile-nav-link">Publications</a>
+        <a href="chinmaya-udghosh.html" class="mobile-nav-link">Chinmaya Udghosh</a>
+        <a href="art.html" class="mobile-nav-link">Art</a>
+        <a href="social.html" class="mobile-nav-link">Social</a>
+        <a href="wings.html" class="mobile-nav-link">Centres</a>
+        </nav>
+      <a href="join.html" class="mobile-cta">Join CHYK →</a>
+    </div>
+    <p class="mobile-menu-footer">CHYK — Chinmaya Yuva Kendra © 2026</p>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo">
+        <img src="assets/site/branding/chyk-logo-white.png" alt="CHYK" class="logo-img">
+        <span class="logo-text">CHYK</span>
+      </a>
+      <nav class="desktop-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="activities.html" class="nav-link">Activities</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="content-hub.html" class="nav-link">Content Hub</a>
+        <div class="nav-more-wrapper">
+          <button class="nav-more-trigger nav-link">Publications <span class="nav-arrow">&#8595;</span></button>
+          <div class="nav-dropdown">
+            <a href="chinmaya-udghosh.html">Chinmaya Udghosh</a>
+            <a href="magazine.html">Magazine</a>
+          </div>
+        </div>
+        <div class="nav-more-wrapper">
+          <button class="nav-more-trigger nav-link">More <span class="nav-arrow">↓</span></button>
+          <div class="nav-dropdown">
+            <a href="talks-and-articles.html">Talks & Discourses</a>
+            <a href="articles.html">Articles & Essays</a>
+            <a href="art.html">Art</a>
+            <a href="social.html">Social</a>
+            <a href="wings.html">Centres</a>
+          </div>
+        </div>
+        <a href="join.html" class="nav-link nav-cta magnetic-btn">Join CHYK</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-wrapper">
+
+    <!-- Hero -->
+    <section class="page-hero">
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <p class="page-hero-eyebrow"><span class="eyebrow-dot"></span> The Flagship Voice of CHYK</p>
+        <h1 class="page-hero-title">Chinmaya<br><span class="text-gold">Udghosh</span></h1>
+        <p class="page-hero-subtitle">The premier international youth magazine of the Chinmaya Yuva Kendra — bringing dynamic spirituality, thought-provoking essays, and the voice of young seekers to readers across the world.</p>
+        <div class="flex gap-sm mt-md">
+          <a href="https://www.chinmayaudghosh.in/" class="btn btn-primary magnetic-btn" target="_blank" rel="noopener">Visit Chinmaya Udghosh ↗</a>
+        </div>
+      </div>
+      <div class="page-hero-big-text">UDGHOSH</div>
+    </section>
+
+    <!-- Issues & Editions -->
+    <section class="section" id="udghosh-issues">
+      <div class="container">
+        <div class="section-hrow">
+          <div>
+            <p class="section-eyebrow"><span class="eyebrow-dot"></span> Issues & Editions</p>
+            <h2 class="section-title">Browse the <span class="text-gold">Archive</span></h2>
+          </div>
+          <a href="https://www.chinmayaudghosh.in/" class="btn btn-outline" style="flex-shrink:0;" target="_blank" rel="noopener">All Issues ↗</a>
+        </div>
+        <p class="text-dim" style="font-size:0.9rem; margin-bottom:2rem;">Tap any cover to view it.</p>
+        <div class="gallery-masonry udghosh-clickable" id="udghosh-issues-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Articles & Reflections / Open Doorways -->
+    <section class="section" style="background:#000; border-top:1px solid rgba(255,255,255,0.05);" id="udghosh-articles">
+      <div class="container">
+        <div class="section-hrow" style="margin-bottom:2rem;">
+          <div>
+            <p class="section-eyebrow"><span class="eyebrow-dot"></span> Read Chinmaya Udghosh</p>
+            <h2 class="section-title">Articles &amp; Reflections.<br><span class="text-gold">Open Doorways.</span></h2>
+          </div>
+        </div>
+        <div class="publication-article-grid" id="udghosh-articles-grid">
+          <!-- Populated by JS -->
+        </div>
+        <div class="no-results" id="udghosh-articles-empty" style="display:none;"><div class="empty-state"><p>New writing will appear here soon.</p></div></div>
+      </div>
+    </section>
+
+    <!-- Posters -->
+    <section class="section udghosh-posters-section" id="udghosh-posters" style="background:#000; border-top:1px solid rgba(255,255,255,0.05);">
+      <div class="container">
+        <div class="text-center" style="margin-bottom:2.5rem;">
+          <p class="section-eyebrow" style="justify-content:center;"><span class="eyebrow-dot"></span> Posters</p>
+          <h2 class="section-title gsap-reveal">Visual <span class="text-gold">Inspiration</span></h2>
+          <p class="text-dim" style="font-size:0.95rem; margin-top:0.75rem;">Tap a poster to view it full-size.</p>
+        </div>
+        <div class="udghosh-posters-grid udghosh-clickable" id="udghosh-posters-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/about/chyk-emblem.webp" alt="CHYK Emblem" class="footer-emblem">
+        <p class="footer-tagline">Find Yourself.</p>
+        <address class="footer-address">
+          <strong style="color:rgba(255,255,255,.7);font-style:normal;">All India Chinmaya Yuva Kendra (AICHYK)</strong><br>
+          Chinmaya Shivam, Flat #304, 3rd Floor, Shiv Shaila Apartments, Next to Konark Empress, Inside Geeta Theatre Compound, Worli Naka, Dr. E Moses Road, Mumbai - 400018, Maharashtra, India.<br>
+          <a href="mailto:info@chinmayayuvakendra.com">info@chinmayayuvakendra.com</a> &middot; <a href="tel:+917667715050">7667715050</a>
+        </address>
+        <div class="footer-social-row">
+          <a href="https://www.youtube.com/@chykindia" class="footer-social-icon" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.8-.5-5.6a2.9 2.9 0 0 0-2-2C18.7 4 12 4 12 4s-6.7 0-8.5.4a2.9 2.9 0 0 0-2 2C1 8.2 1 12 1 12s0 3.8.5 5.6a2.9 2.9 0 0 0 2 2C5.3 20 12 20 12 20s6.7 0 8.5-.4a2.9 2.9 0 0 0 2-2C23 15.8 23 12 23 12zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z"/></svg></a>
+          <a href="https://www.facebook.com/chykIndia/" class="footer-social-icon" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="https://www.instagram.com/chykindia/" class="footer-social-icon" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://x.com/chykindia" class="footer-social-icon" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.4 7.3L22 22h-6.2l-4.8-6.3L5.4 22H2.6l6.9-7.9L2 2h6.3l4.4 5.8L18.2 2zm-1.1 18h1.7L7 3.8H5.2L17.1 20z"/></svg></a>
+          <a href="https://linktr.ee/chykindia" class="footer-social-icon" target="_blank" rel="noopener" aria-label="Linktree — all CHYK links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Navigate</h5>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="activities.html">Activities</a>
+          <a href="events.html">Events</a>
+          <a href="content-hub.html">Content Hub</a>
+          <a href="join.html">Join CHYK</a>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="talks-and-articles.html">Talks &amp; Discourses</a>
+          <a href="articles.html">Articles &amp; Essays</a>
+          <a href="chinmaya-udghosh.html">Chinmaya Udghosh</a>
+          <a href="art.html">Art &amp; Culture</a>
+          <a href="social.html">Social Media</a>
+        </div>
+        <div class="footer-col">
+          <h5>Community</h5>
+          <a href="wings.html">Centres</a>
+          <a href="leaders.html">Leaders</a>
+          <a href="alumni.html">Alumni</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="https://www.chinmayamission.com" target="_blank" rel="noopener">Chinmaya Mission</a>
+        </div>
+        <div class="footer-col">
+          <h5>Related Links</h5>
+          <a href="https://www.chinmayayuvakendra.com/" target="_blank" rel="noopener">CHYK &ndash; Yuva Kendra</a>
+          <a href="https://archives.chinmayamission.com/" target="_blank" rel="noopener">Chinmaya Archives</a>
+          <a href="https://www.upanishadganga.com/" target="_blank" rel="noopener">Upanishad Ganga</a>
+          <a href="https://vibhooti.chinmayamission.com/" target="_blank" rel="noopener">Chinmaya Vibhooti</a>
+          <a href="https://sidhbari.chinmayamission.com/" target="_blank" rel="noopener">Sandeepany Himalayas</a>
+          <a href="https://chinfo.org/" target="_blank" rel="noopener">Chinmaya International Foundation</a>
+          <a href="https://www.cirschool.org/" target="_blank" rel="noopener">Chinmaya International Residential School</a>
+          <a href="https://www.cvv.ac.in/" target="_blank" rel="noopener">Chinmaya Vishwa Vidyapeeth</a>
+          <a href="https://cordindia.in/" target="_blank" rel="noopener">Chinmaya Organisation for Rural Development</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CHYK &mdash; All India Chinmaya Yuva Kendra. All rights reserved.</p>
+      <p>A wing of <a href="https://www.chinmayamission.com" target="_blank" rel="noopener">Chinmaya Mission</a></p>
+    </div>
+  </footer>
+
+  <script src="data/magazine.js" defer></script>
+  <script src="data/articles.js" defer></script>
+  <script src="js/base.js" defer></script>
+  <script src="js/mobile-fun.js" defer></script>
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var mag = (window.CHYK_DATA && window.CHYK_DATA.magazine) || {};
+    var esc = function (s) {
+      return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    };
+    var openImg = function (img, title) {
+      if (window.CHYK && typeof window.CHYK.openLightbox === "function") {
+        window.CHYK.openLightbox(img, title);
+      } else if (img) {
+        window.open(img, "_blank");
+      }
+    };
+    // Delegated click: any image with data-full opens in the lightbox
+    document.querySelectorAll(".udghosh-clickable").forEach(function (grid) {
+      grid.addEventListener("click", function (e) {
+        var img = e.target.closest("img[data-full]");
+        if (img) openImg(img.getAttribute("data-full"), img.getAttribute("data-title") || "");
+      });
+    });
+
+    function clickableImg(src, title) {
+      return '<div class="gallery-item"><img src="' + esc(src || "assets/placeholder.jpg") +
+        '" data-full="' + esc(src) + '" data-title="' + esc(title) +
+        '" alt="' + esc(title) + '" loading="lazy" style="cursor:pointer;"></div>';
+    }
+
+    // Issues & Editions — clickable covers
+    var ig = document.getElementById("udghosh-issues-grid");
+    if (ig) {
+      ig.innerHTML = (mag.udghosh || []).map(function (i) {
+        var label = (i.title || "Chinmaya Udghosh") + " — " + (i.issue || "") + (i.theme ? " · " + i.theme : "");
+        return clickableImg(i.image, label);
+      }).join("");
+    }
+
+    // Articles & Reflections (Open Doorways) — full reading cards -> article.html
+    var cuArticles = ((window.CHYK_DATA && window.CHYK_DATA.udghoshArticles) || [])
+      .filter(function (a) { return a.published !== false; });
+    if (!cuArticles.length) {
+      cuArticles = ((window.CHYK_DATA && window.CHYK_DATA.articles) || [])
+        .filter(function (a) { return a.category === "Chinmaya Udghosh"; });
+    }
+    var ag = document.getElementById("udghosh-articles-grid");
+    var agEmpty = document.getElementById("udghosh-articles-empty");
+    if (ag) {
+      ag.innerHTML = cuArticles.map(function (a, idx) {
+        var num = String(idx + 1).padStart(2, "0");
+        var source = esc(a.category) + (a.source && a.source !== a.category ? " / " + esc(a.source) : "");
+        return '<a class="publication-article-card" href="article.html?id=' + encodeURIComponent(a.id) + '&from=chinmaya-udghosh.html">' +
+          '<div class="publication-article-image"><img src="' + esc(a.image || "assets/placeholder.jpg") + '" alt="' + esc(a.title) + '" loading="lazy"><span>' + num + '</span></div>' +
+          '<div class="publication-article-body">' +
+          '<p class="publication-article-source">' + source + '</p>' +
+          '<h3>' + esc(a.title) + '</h3>' +
+          '<p class="publication-article-desc">' + esc(a.shortDesc) + '</p>' +
+          '<div class="publication-article-meta"><span>' + esc(a.author || "CHYK") + '</span><span>' + esc(a.readTime || "5 min") + ' read</span></div>' +
+          '</div></a>';
+      }).join("");
+      if (agEmpty) agEmpty.style.display = cuArticles.length ? "none" : "block";
+    }
+
+    // Posters
+    var pg = document.getElementById("udghosh-posters-grid");
+    if (pg) {
+      pg.innerHTML = (mag.posters || []).map(function (p) {
+        return clickableImg(p.image, p.title || p.alt || "Poster");
+      }).join("");
+    }
+  });
+  </script>
+</body>
+</html>
